@@ -1,0 +1,1743 @@
+Wykład pierwszy. Linie, czyli drogi do króla.
+
+Mapa: trzydzieści tematów, sześć pomysłów.
+
+Piotr: Ekspercie, mam listę trzydziestu tematów taktycznych. Zaciągnięcia, odciągnięcia, zasłony, rentgen, młynek. Czy da się to w ogóle ogarnąć?
+
+Ekspert: Trzydzieści to liczba z okładki. W środku jest sześć pomysłów, które bardzo starannie przebrały się za trzydzieści.
+
+Piotr: Sześć?
+
+Ekspert: Sześć. Ale najpierw jedna zasada tego cyklu. Nie będziesz niczego ustawiał w głowie. Żadnych diagramów, żadnych wariantów do śledzenia. Od tego jest szachownica. Tutaj rozmawiamy o tym, czego szachownica sama ci nie powie: dlaczego to wszystko w ogóle działa.
+
+Piotr: To zacznijmy od początku. Czym właściwie jest kombinacja?
+
+Ekspert: Wymuszonym ciągiem ruchów, zwykle z ofiarą, po którym prosty cios nagle staje się możliwy. Zwróć uwagę na słowo prosty. Na końcu prawie każdej kombinacji czeka coś, co znasz od dawna: mat, widełki, związanie, podwójne uderzenie. Finał rzadko jest trudny. Trudne jest doprowadzenie do sytuacji, w której ten finał w ogóle istnieje.
+
+Piotr: A ofiara?
+
+Ekspert: Ofiara to nie prezent. To przelew. Płacisz materiałem, a kupujesz coś, czego nie widać w liczeniu punktów: czas, otwartą linię, ważne pole albo złe ustawienie figury przeciwnika. Jeśli za swój materiał nie dostajesz nic z tej listy, to rzeczywiście był prezent. Przeciwnik zwykle bardzo za niego dziękuje.
+
+Piotr: Dobrze. To te sześć pomysłów.
+
+Ekspert: Pierwszy: otwarcie linii. Wieże, gońce i hetman są tak silne, jak drogi, po których jeżdżą. Pytanie brzmi: która linia prowadzi do jego króla i ile zapłacę, żeby ją otworzyć?
+
+Drugi: uwolnienie. Tu przeszkoda jest twoja własna. Twoja figura stoi na drodze innej twojej figurze. Pytanie: kto mi tu przeszkadza i czy może zejść z drogi z tempem?
+
+Trzeci: zaciągnięcie. To ty decydujesz, gdzie stanie figura przeciwnika. Pytanie: dokąd chcę ją ściągnąć?
+
+Czwarty: odciągnięcie. Tym razem nie obchodzi cię, dokąd figura pójdzie, tylko skąd odejdzie. Bo odchodząc, przestaje czegoś pilnować. Pytanie: kto tu pilnuje i ile ma zadań?
+
+Piotr: Zaciągnięcie i odciągnięcie brzmią jak to samo.
+
+Ekspert: Bywa, że to nawet ten sam ruch. Różnica leży w pytaniu, które zadajesz. Zaciągnięcie pyta: dokąd? Odciągnięcie pyta: skąd? Zapamiętaj tę parę słów. Wróci w trzecim i czwartym wykładzie.
+
+Piotr: A pozostałe dwa?
+
+Ekspert: Piąty: zasłona. Strażnika nie ruszasz. Stawiasz mur między nim a tym, czego pilnuje. Pytanie: czy obrońca broni z daleka? Bo jeśli broni z bliska albo jest skoczkiem czy pionem, muru nie ma gdzie postawić.
+
+Szósty: figura z tyłu. Otwarty atak, rentgen i młynek. Tu siła nie siedzi w figurze, która się rusza, tylko w tej, która stoi za nią. Pytanie: co stoi za moimi figurami, a co za jego?
+
+Piotr: Skąd mam wiedzieć, kiedy w ogóle szukać kombinacji?
+
+Ekspert: Kombinacje nie spadają z nieba. Rodzą się z wad pozycji. Najczęstsze są cztery: król bez osłony, figura bez obrony, obrońca, który ma dwa zadania naraz, i figury ustawione na jednej linii. Słyszysz w głowie którąś z tych czterech rzeczy, zaczynasz szukać. Nie słyszysz żadnej, kombinacji najczęściej nie ma i szkoda na nią czasu.
+
+Piotr: A jeśli wada jest, ale przeciwnik zaraz ją naprawi?
+
+Ekspert: Dlatego kombinacja musi być wymuszona. Okazja jest zawsze chwilowa. Przeciwnikowi wystarczy jeden spokojny ruch, żeby wadę usunąć. Szach, bicie, groźba: te trzy rodzaje ruchów mają wspólną cechę. Przeciwnik nie ma czasu na naprawianie swoich problemów, bo musi odpowiadać na twoje.
+
+Piotr: To od czego zaczynamy?
+
+Ekspert: Od dróg. Dziś rodzina pierwsza: otwarcie linii. Sześć tematów z twojej listy, jeden pomysł.
+
+Wieża w garażu.
+
+Piotr: Dlaczego akurat drogi?
+
+Ekspert: Bo wieża bez otwartej linii to ciężarówka w garażu. Ma potężny silnik i stoi. Goniec za własnymi pionami to samo, tylko mniejsze auto. Figury dalekosiężne potrzebują dróg. Bez nich ich siła istnieje tylko w tabelce wartości figur.
+
+Piotr: A co zamyka drogi?
+
+Ekspert: Prawie zawsze piony. Twoje i jego. Posłuchaj prostej scenki. Twoja wieża stoi na linii. Przed nią twój pion. Dalej jego pion. Na końcu jego król. Dwa piony, dwie zamknięte furtki. Zniknie twój pion, linia jest półotwarta: wieża widzi już jego piona i na niego naciska. Zniknie i jego pion, linia jest otwarta i wieża patrzy królowi prosto w oczy.
+
+Piotr: Jak usunąć te piony?
+
+Ekspert: Są trzy sposoby, od najtańszego do najdroższego. Pierwszy: wymiana. Twój pion uderza w jego piona, ktoś kogoś bije i na linii robi się luźniej. Drugi: ofiara piona. Dajesz mu piona, on go bierze i tym biciem sam otwiera ci drogę. Trzeci, najostrzejszy: ofiara figury. Oddajesz skoczka albo gońca za piona, który zamyka linię. Płacisz dużo, ale drogę dostajesz od razu, bez czekania.
+
+Piotr: Figura za piona? To brzmi jak zły interes.
+
+Ekspert: W sklepie tak. W ataku na króla niekoniecznie. Liczy się nie to, ile płacisz, tylko co kupujesz i jak szybko możesz z tego skorzystać. Figura, która stoi z boku i nic nie robi, jest warta mniej, niż mówi tabelka. Otwarta linia prowadząca do króla bywa warta więcej.
+
+Piotr: A co się dzieje, kiedy linia jest już otwarta?
+
+Ekspert: Pojawiają się trzy zagrożenia. Szach po linii. Związanie: figura, która stoi na linii przed swoim królem, nie może z niej zejść, bo odsłoniłaby króla. Staje się tarczą, której nie wolno odejść. I wtargnięcie: wieża wjeżdża na przedostatnią albo ostatnią linię przeciwnika i zaczyna tam zbierać wszystko, co nie jest przykręcone.
+
+Piotr: I tyle?
+
+Ekspert: Tyle wystarcza. Te trzy zagrożenia naraz to więcej, niż jeden król jest w stanie obsłużyć.
+
+Cztery pary lustrzanych linii.
+
+Piotr: Na mojej liście są cztery osobne tematy: linie de i e, ce i ef, be i gie, a i ha. Czemu akurat pary?
+
+Ekspert: Bo szachownica jest lustrem. Każda linia ma swoją figurę, która na niej startuje. W środku hetman i król, czyli de i e. Obok gońce, ce i ef. Dalej skoczki, be i gie. Na brzegach wieże, a i ha. Każda para leży w tej samej odległości od środka, tylko po dwóch stronach lustra. I każda para ma swój typowy scenariusz ataku.
+
+Piotr: To po kolei. De i e.
+
+Ekspert: Linie de i e prowadzą do króla, który został w centrum. Minęło dziesięć, dwanaście ruchów, twoje figury są rozwinięte, a jego król wciąż stoi na swoim polu wyjściowym. To nie jest odwaga. To zaproszenie z podanym adresem. Otwierasz centrum, stawiasz wieże na środkowych liniach i król nie ma dokąd uciec.
+
+Piotr: Dlaczego nie ma? Przecież może jeszcze zroszować.
+
+Ekspert: Może, jeśli zdąży. A często nie zdąży, bo przeszkadzają mu własne figury. Król w centrum jest jak gospodarz, który nie może wyjść z domu, bo w drzwiach stoją jego właśni goście. Goniec, który jeszcze nie wyszedł, zajmuje pole, przez które król chciałby przejść do roszady. A każdy ruch, który przeciwnik poświęca na sprzątanie przedpokoju, ty poświęcasz na otwieranie drzwi.
+
+Piotr: Ce i ef?
+
+Ekspert: Linia ef to droga do najsłabszego miejsca w obozie przeciwnika. Na początku partii obok króla stoi pion, którego broni tylko sam król. Żadna inna figura. A po krótkiej roszadzie na linii ef stoi twoja wieża i ma jedną wielką zaletę: nie musi nigdzie jechać. Już tam jest. Wystarczy, że twój pion ef pójdzie do przodu i zostanie wymieniony, a wieża od razu włącza się do ataku.
+
+Piotr: Gram angielską w systemie Botwinnika. Tam też pcham piona ef.
+
+Ekspert: No właśnie. Ten pion idzie do przodu nie po to, żeby gdzieś dojść. Idzie po to, żeby zrobić miejsce wieży, która stoi za nim.
+
+Piotr: A linia ce?
+
+Ekspert: To lustro linii ef. Kiedy przeciwnik roszuje długo, jego król staje właśnie na linii ce. Wtedy ta linia przestaje być spokojną drogą dla wieży i staje się korytarzem prosto do króla. W smoku, jednym z najostrzejszych wariantów obrony sycylijskiej, wygląda to podręcznikowo. Białe roszują długo i atakują na skrzydle królewskim, a czarne odpowiadają po półotwartej linii ce, prosto w białego króla.
+
+Piotr: Be i gie?
+
+Ekspert: To linie wyścigu. Kiedy królowie zroszowali na różne strony, obie strony rzucają piony na króla przeciwnika. I tu ważna rzecz, której wielu graczy nie rozumie. Pion w szturmie nie idzie po to, żeby dojść. Idzie po to, żeby zostać zbitym albo wymienionym we właściwym miejscu i otworzyć linię dla wież. To bardzo szlachetna, choć krótka kariera.
+
+Piotr: Czyli piony w szturmie to kamikaze.
+
+Ekspert: Z całym szacunkiem dla pionów: tak. Dlatego w takim wyścigu oddanie piona, żeby otworzyć linię o jeden ruch szybciej, jest często najtańszym zakupem w całej partii. W wyścigu nie wygrywa ten, kto ma więcej materiału. Wygrywa ten, kto pierwszy daje szacha, po którym przeciwnik nie ma już czasu na własny atak.
+
+Piotr: I na koniec a i ha.
+
+Ekspert: Linie brzegowe. Linia ha to klasyka ataku na krótką roszadę. Wieża albo hetman na linii ha, a na jej końcu, w rogu albo tuż obok, król, który myślał, że jest bezpieczny, bo schował się za pionami. Bobby Fischer, który nie marnował słów, streścił to podobno tak: otwórz linię ha, ofiara, ofiara, mat. Linia a robi to samo po drugiej stronie lustra, przeciwko długiej roszadzie. Tylko rzadziej, bo królowie rzadziej tam mieszkają.
+
+Linia pionowa i przekątna.
+
+Piotr: Na liście są jeszcze dwa ogólne tematy: otwarcie linii pionowej i otwarcie przekątnej. Czym przekątna różni się od linii?
+
+Ekspert: Linią pionową jeżdżą wieże i hetman. Przekątną gońce i hetman. Mechanizm jest ten sam: usuwasz piona, który zamyka drogę. Ale przekątna ma jedną cechę, o której warto pamiętać. Wszystkie pola na przekątnej mają jeden kolor. Goniec na otwartej przekątnej atakuje wyłącznie pola swojego koloru. Dlatego otwarcie przekątnej jest groźne wtedy, gdy osłona króla ma dziury właśnie w tym kolorze.
+
+Piotr: Dziury?
+
+Ekspert: Pola obok króla, których żaden jego pion już nie pilnuje, bo piony poszły do przodu albo zniknęły. Goniec na takiej przekątnej to snajper z widokiem na niezasłonięte okno. A hetman, który stanie za gońcem na tej samej przekątnej, robi z tego okna drzwi.
+
+Piotr: A otwiera się ją tak samo?
+
+Ekspert: Tak samo: wymianą albo ofiarą, która usuwa piona stojącego na przekątnej. Najczęściej to pion z osłony króla. I tu jedno rozróżnienie, które przyda się w następnym wykładzie. Otwarcie linii to usuwanie przeszkody, która nie jest twoja albo nie tylko twoja. Kiedy drogę zastawia twój własny pion albo twoja figura, to już inny temat: uwolnienie. Wtedy nie płacisz za usunięcie przeszkody. Po prostu każesz jej zejść z drogi, najlepiej z tempem.
+
+Czas, czyli wyścig o okno.
+
+Piotr: Mechanizm rozumiem. Ale dlaczego czasem otwieram linię i nic z tego nie wychodzi?
+
+Ekspert: Bo otwarcie linii to wyścig z zegarem, a nie tylko z przeciwnikiem. Każda okazja ma swoje okno. Król w centrum potrzebuje dwóch, trzech ruchów, żeby zroszować. Jeśli otwierasz centrum, a on w tym czasie zdąży, okno się zamyka. Zostajesz z mniejszą ilością materiału i z otwartą linią, która prowadzi donikąd.
+
+Piotr: Jak zdążyć?
+
+Ekspert: Wymuszeniem. Każdy twój ruch w trakcie otwierania musi coś robić: dawać szacha, bić albo czymś grozić. Wtedy przeciwnik nie ma tego jednego spokojnego ruchu, którego potrzebuje. Jeden spokojny ruch w środku twojego planu to dla niego prezent. A przeciwnik, który złapał oddech, bardzo szybko przestaje być ofiarą.
+
+Piotr: A druga strona zegara?
+
+Ekspert: Rozwój. Otwarta linia jest dwukierunkowa, jak autostrada. Ty możesz nią przyjechać, ale on też. Linia otwiera się nie dla ciebie, tylko dla tego, kto ma więcej figur gotowych, żeby z niej skorzystać. Masz w grze cztery figury, a on jedną: otwieraj. Jest odwrotnie: właśnie otwierasz drzwi jego figurom.
+
+Piotr: Czyli przed otwarciem liczę?
+
+Ekspert: Liczysz, ale nie warianty. Liczysz figury. Ile moich figur dojedzie do tej linii w dwóch ruchach, a ile jego? Jeśli wynik jest wyraźnie po twojej stronie, linia jest twoja.
+
+Logika, czyli za co płacisz.
+
+Piotr: Spróbuj to zebrać w jedno zdanie. Dlaczego otwarcie linii działa?
+
+Ekspert: Bo zamienia uśpioną siłę w działającą. Twoje figury dalekosiężne mają siłę, ale zamkniętą w garażu. Król przeciwnika ma osłonę, ale tylko dopóki stoją piony. Otwarcie linii robi dwie rzeczy jednym ruchem: wypuszcza twoje figury i zdejmuje mu dach nad głową. Płacisz materiałem, kupujesz czas i drogę. Materiał wraca później, z nawiązką, albo zamienia się w mata.
+
+Piotr: To było więcej niż jedno zdanie.
+
+Ekspert: Jedno zdanie jest dla tych, którzy już rozumieją. Ty rozumiesz od trzech minut.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej partii jest ten temat?
+
+Ekspert: Po pięciu sygnałach. Słuchaj uważnie, bo to najważniejsza część dzisiejszego wykładu.
+
+Pierwszy: król przeciwnika stoi tam, gdzie zbiegają się linie. W centrum albo za pionami, które już ruszyły do przodu.
+
+Drugi: twoje figury dalekosiężne stoją za zamkniętymi drzwiami, a za drzwiami jest coś cennego.
+
+Trzeci: masz przewagę w rozwoju. Więcej figur w grze, połączone wieże.
+
+Czwarty: piony stoją naprzeciw siebie, gotowe do wymiany. To znaczy, że linię da się otworzyć jednym ruchem.
+
+Piąty: na linii przed jego królem stoi jakaś figura. To kandydatka do związania.
+
+Gdy słyszysz trzy z tych sygnałów naraz, zatrzymaj się i licz.
+
+Piotr: A jeśli słyszę jeden?
+
+Ekspert: To graj dalej normalnie i obserwuj. Jeden sygnał to plotka. Trzy to wiadomość.
+
+Kiedy to nie działa.
+
+Piotr: A kiedy otwarcie linii zawodzi?
+
+Ekspert: Najczęściej w trzech sytuacjach. Po pierwsze: otwierasz linię, ale nie masz kim po niej wjechać. Drzwi otwarte, a goście jeszcze w szatni.
+
+Po drugie: przeciwnik ma ruch pośredni. Zamiast bronić się biernie, sam daje szacha albo proponuje wymianę hetmanów. Bez hetmanów atak na króla zwykle traci połowę siły, a twoja ofiara zostaje rachunkiem bez towaru.
+
+Po trzecie: król robi krok w bok, na pole, gdzie stoją jeszcze nienaruszone piony. Wtedy otwarta linia prowadzi w pustkę. Otworzyłeś drzwi do pokoju, z którego lokator właśnie się wyprowadził.
+
+Piotr: Jest jeszcze czwarta sytuacja. Otwieram linię do własnego króla.
+
+Ekspert: Zdarza się częściej, niż ktokolwiek przyznaje. Zanim pchniesz piona przed własnym królem, sprawdź, czyja linia się otwiera.
+
+Strona broniącego.
+
+Piotr: A jeśli to mój król stoi w centrum?
+
+Ekspert: Wtedy obowiązuje kilka prostych zasad. Nie otwieraj centrum sam. Nie zbieraj pionów, jeśli bicie otwiera linię do twojego króla. To najczęstsza pułapka w gambitach: pion jest za darmo, a rachunek przychodzi kilka ruchów później. Jeśli jesteś opóźniony w rozwoju, trzymaj linie zamknięte i najpierw skończ rozwój. A gdy linia jest już otwarta, zajmij ją pierwszy albo postaw na niej coś, co ją zatka. Przeciw wieży na otwartej linii najlepiej działa druga wieża naprzeciwko.
+
+Piotr: Czyli obrona to przede wszystkim zamykanie dróg.
+
+Ekspert: Obrona to przede wszystkim liczenie czasu. Każdy ruch, w którym przeciwnik niczym ci nie grozi, to ruch, w którym możesz zroszować, zamknąć linię albo wprowadzić figurę. Atakujący żyje z wymuszenia. Obrońca żyje z wolnych ruchów.
+
+Opera, czyli partia tyłem do sceny.
+
+Piotr: Opowiedz jakąś historię. Najlepiej taką, której nie muszę sobie rozstawiać.
+
+Ekspert: Paryż, jesień tysiąc osiemset pięćdziesiątego ósmego roku. Paul Morphy, najlepszy szachista swoich czasów i wielki miłośnik opery, jest gościem księcia Brunszwiku w jego operowej loży. Loża jest tak blisko sceny, że według świadka dałoby się z niej pocałować primadonnę. Morphy przyszedł słuchać muzyki. Książę przyszedł grać w szachy. Gospodarzem jest książę, a w jego loży Morphy siada zwykle tyłem do sceny. Tego wieczoru gra przeciwko księciu i hrabiemu Isouard, którzy naradzają się nad każdym ruchem.
+
+Piotr: A jaka opera szła tego wieczoru?
+
+Ekspert: Historycy szachów spierają się o to do dziś. Morphy by im nie pomógł. Siadał tyłem do sceny.
+
+Piotr: A partia?
+
+Ekspert: Przez całą partię czarny król nie ruszy się ze swojego pola wyjściowego. Goniec i wieża czarnych po stronie królewskiej nie zrobią ani jednego ruchu. To dokładnie scenariusz z linii de i e: król w centrum i opóźniony rozwój.
+
+Morphy robi coś odwrotnego. Szybko rozwija figury, roszuje w długą stronę i jego wieża od razu staje na linii de, wycelowana w czarny obóz. A potem zaczyna płacić. Oddaje skoczka za dwa piony, żeby otworzyć drogę gońcowi z szachem. Oddaje wieżę za skoczka, żeby nie stracić ani jednego tempa. Na koniec oddaje hetmana, z szachem. Czarny skoczek musi go zbić i schodzi przy tym z linii de. Linia otwiera się do samego końca. Ostatni ruch: wieża Morphy'ego wjeżdża na ostatnią linię. Mat.
+
+Piotr: Oddał prawie wszystko.
+
+Ekspert: I za każdą ofiarę kupił to samo: czas i linię de. Czarni do końca partii nie zdążyli zroszować, bo ich własny goniec wciąż stał królowi w drzwiach. Cała partia trwała siedemnaście ruchów. Opera, jak się domyślasz, trwała dłużej.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: linia otwiera się dla tego, kto pierwszy nią przyjedzie.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: która linia prowadzi do jego króla i co ją zamyka?
+
+Drugie: ile moich figur dojedzie do niej w dwóch ruchach, a ile jego?
+
+Trzecie: czy każdy mój ruch po drodze coś wymusza? Szach, bicie, groźba.
+
+W skrócie.
+
+Ekspert: Podsumujmy. Figury dalekosiężne są tak silne jak ich drogi, a drogi zamykają piony. Linie otwiera się wymianą, ofiarą piona albo ofiarą figury. Pary linii to lustra: de i e na króla w centrum, ef i ce na słaby punkt obok króla i na długą roszadę, gie i be w wyścigu pionów, ha i a na brzegach. Przekątna widzi pola jednego koloru, więc szukaj dziur w tym kolorze. A wszystko rozstrzyga czas: wymuszenie i przewaga w rozwoju. W następnym wykładzie przeszkoda będzie twoja własna.
+
+Piotr: Czyli w skrócie: zanim otworzę drzwi, sprawdzam, kto pierwszy przez nie wejdzie.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład drugi. Uwolnienie, czyli własna figura na drodze.
+
+Przeszkoda w twoich barwach.
+
+Piotr: Ekspercie, w zeszłym tygodniu otwieraliśmy linie. Usuwaliśmy piony, płaciliśmy materiałem i kupowaliśmy drogi do króla.
+
+Ekspert: A na koniec obiecałem ci, że dziś przeszkoda będzie twoja własna.
+
+Piotr: Szczerze mówiąc, nie rozumiem, czemu to osobny temat. Własną figurę mogę przesunąć, kiedy chcę. Przecież mnie słucha.
+
+Ekspert: Słucha. I właśnie w tym problem. Słucha, więc przestajesz ją widzieć. Figurę przeciwnika oglądasz uważnie, bo jest celem albo zagrożeniem. Swoje figury traktujesz jak meble we własnym mieszkaniu. Stoją, gdzie stoją, i nikt się nad nimi nie zastanawia. Aż do dnia, kiedy trzeba wnieść fortepian, a w przedpokoju stoi szafa.
+
+Piotr: I tą szafą jest moja figura.
+
+Ekspert: Często najlepsza. Dobrze ustawiona, aktywna, taka, z której jesteś dumny. Na tym polega cały dowcip tego tematu. Przeszkoda nie wygląda na przeszkodę. Wygląda na zaletę pozycji.
+
+Piotr: Dobrze, ale gdzie tu trudność? Przesuwam figurę i droga jest wolna.
+
+Ekspert: Trudnością jest czas. Każdy ruch, którym robisz miejsce, to ruch, w którym przeciwnik coś robi. Zamyka linię, broni pola, ucieka królem. Przestawienie mebli trwa jeden ruch. A jeden ruch w ataku to cała wieczność. Przeciwnik zdąży w tym czasie przestawić swoje meble, i to zwykle tak, żeby twój fortepian nigdzie się nie zmieścił.
+
+Piotr: Czyli figura musi zejść z drogi tak, żeby przeciwnik nie dostał tej wieczności.
+
+Ekspert: Dokładnie. I to jest serce dzisiejszego wykładu. Uwolnienie to nie jest samo zejście z drogi. To zejście z drogi z tempem.
+
+Zejść z drogi z tempem.
+
+Piotr: Co to znaczy: z tempem?
+
+Ekspert: Tak, żeby ruch, którym robisz miejsce, sam coś wymuszał. Te same trzy słowa co tydzień temu: szach, bicie, groźba. Figura schodzi z drogi i przy okazji daje szacha. Albo coś zbija. Albo czemuś grozi. Przeciwnik musi na to odpowiedzieć i nie ma czasu zająć się tym, co się właśnie otworzyło.
+
+Piotr: A wtedy?
+
+Ekspert: Wtedy dzieje się rzecz piękna. Jednym ruchem uruchamiasz dwie figury. Tę, która odeszła, bo grozi z nowego miejsca. I tę, która stała za nią, bo właśnie dostała drogę. Dwie groźby, a przeciwnik ma jeden ruch na odpowiedź. To prosta arytmetyka. Nie da się jej przegadać.
+
+Piotr: A jeśli figura nie ma gdzie zejść z tempem? Wszystkie jej ruchy są spokojne.
+
+Ekspert: Wtedy zostaje drugi sposób, ostrzejszy. Ofiara uwalniająca. Figura idzie tam, gdzie można ją zbić. Czasem wręcz rzuca się pod bicie, z szachem albo z groźbą, której nie da się zignorować. Przeciwnik ją bierze, a ty dostajesz wolną drogę. I to z tempem, bo on właśnie zużył swój ruch na bicie.
+
+Piotr: Oddaję figurę tylko po to, żeby jej nie było?
+
+Ekspert: Tak. To najdziwniejsza myśl w tym wykładzie, więc powiem ją powoli. W ofierze uwalniającej figura nie jest warta tego, co zbije, ani tego, czemu zagrozi. Jest warta pola, które zwalnia. Oddajesz ją nie za to, dokąd idzie, tylko za to, gdzie stała.
+
+Piotr: To tak, jakbym oddał samochód, żeby zwolnić miejsce parkingowe.
+
+Ekspert: Brzmi absurdalnie, dopóki nie wiesz, kto ma na tym miejscu zaparkować. Jeśli twój hetman, który daje stamtąd mata, to samochód był tani.
+
+Piotr: A czym to się różni od otwarcia linii z zeszłego tygodnia? Tam też oddawałem materiał.
+
+Ekspert: Tam płaciłeś za to, żeby zniknęła przeszkoda przeciwnika albo przeszkoda wspólna, czyli pion, który blokuje obie strony. Dziś przeszkoda jest wyłącznie twoja. Przeciwnik jej nie postawił i zwykle nawet o niej nie myśli. Patrzy na twoją wieżę i widzi, że jest zamknięta. Spokojnie liczy figury, które naprawdę mu zagrażają. Wieży za twoim własnym skoczkiem nie liczy. A to błąd, bo ta wieża tylko czeka na swoją kolej.
+
+Piotr: Jest jeszcze odciągnięcie. Tam też figura schodzi z miejsca.
+
+Ekspert: Ale figura przeciwnika. W odciągnięciu zmuszasz jego figurę, żeby odeszła. W uwolnieniu odchodzi twoja, z własnej woli. Dlatego pytanie brzmi nie: kto mu pomaga się bronić? Tylko: kto mi przeszkadza atakować?
+
+Linia pozioma, czyli most między skrzydłami.
+
+Piotr: Na mojej liście są cztery tematy. Pierwszy to uwolnienie linii poziomej.
+
+Ekspert: Linie pionowe prowadzą do przodu, w stronę przeciwnika. Linie poziome prowadzą w bok. Są mostami między skrzydłami. A atak bardzo często potrzebuje przejść przez taki most. Twoje figury stoją po jednej stronie szachownicy, król przeciwnika po drugiej. Hetman albo wieża musi przejechać w bok, a do tego potrzebuje pustej linii poziomej.
+
+Piotr: Jak w wyścigu pionów? Atakuję na jednym skrzydle, a hetman stoi na drugim?
+
+Ekspert: Właśnie tak. Albo wieża. Wieża potrafi wyjechać kawałek do przodu, a potem skręcić i pojechać poziomo pod króla przeciwnika. Jednym skrętem przechodzi z obrony do ataku. Pod warunkiem, że na moście nic nie stoi.
+
+Piotr: A co tam zwykle stoi?
+
+Ekspert: Najczęściej coś twojego. Skoczek, który wybrał sobie ładne pole w centrum. Goniec. Pion, który wysunął się do przodu. Posłuchaj typowej scenki. Twój hetman i twoja wieża stoją na jednej linii poziomej, a między nimi twój skoczek. Na drugim końcu tej linii stoi coś wartościowego przeciwnika. Wystarczy, że skoczek odskoczy z szachem. Przeciwnik zajmuje się królem, a hetman i wieża stoją już połączone na wolnej linii i razem patrzą na cel.
+
+Piotr: A ostatnie linie przeciwnika?
+
+Ekspert: Tam linia pozioma ma szczególną wartość. Dwie wieże na przedostatniej linii przeciwnika to klasyka. Zbierają piony jeden po drugim i spychają króla do rogu. Anglosascy szachiści mówią o nich czule: świnie na siódmej linii. Ale dwie wieże muszą się widzieć. Jeśli między nimi stoi twoja własna figura, masz dwa osobne zwierzęta zamiast stada. Uwolnienie robi z nich stado.
+
+Piotr: Świnie w stadzie. Zapamiętam.
+
+Ekspert: Zapamiętasz lepiej niż połowę teorii otwarć. Tak to już jest z obrazami.
+
+Przekątna, czyli zaspany goniec.
+
+Piotr: Drugi temat: uwolnienie przekątnej.
+
+Ekspert: Goniec jest figurą najbardziej uzależnioną od drogi. Wieża może wyjechać bokiem. Skoczek przeskakuje wszystko. A goniec jedzie po przekątnej albo nie jedzie wcale. Kiedy na jego przekątnej stoi twój własny pion albo twoja figura, goniec śpi. To bardzo niebezpieczny sen, bo przeciwnik przyzwyczaja się, że tego gońca nie ma.
+
+Piotr: Kto mu zwykle zasłania?
+
+Ekspert: Najczęściej pion w centrum. Bardzo typowa sytuacja: twój goniec celuje długą przekątną w róg, w którym przeciwnik zroszował. Ale w połowie drogi stoi twój własny pion. Przekątna jest jak lufa z korkiem. Wtedy pion idzie do przodu, najlepiej z biciem albo z groźbą. Często po prostu daje się zbić. Przeciwnik bierze piona i nagle odkrywa, że róg, w którym siedzi jego król, jest na celowniku.
+
+Piotr: A skoczek?
+
+Ekspert: Skoczek to najlepszy korek na świecie. Bo kiedy wylatuje z lufy, sam też strzela. Skoczek stoi na przekątnej przed twoim gońcem albo przed hetmanem. Odskakuje i z nowego pola atakuje coś cennego. W tym samym ruchu figura za nim budzi się i atakuje coś innego. Albo daje szacha. Przeciwnik ma dwa problemy, a rozwiązać może jeden.
+
+Piotr: Czyli to jest to, o czym mówiłeś. Dwie groźby, jeden ruch.
+
+Ekspert: Dokładnie to. W twoim kursie nazywa się to otwartym atakiem, a szachiści mówią też: atak z odsłony. Wrócimy do niego w szóstym wykładzie, bo to osobna rodzina. Dziś zapamiętaj jedno. Zanim zaczniesz szukać, który ruch skoczka zagrozi najwięcej, sprawdź, kto stoi za tym skoczkiem.
+
+Piotr: A hetman i goniec na jednej przekątnej?
+
+Ekspert: To bateria. Goniec z przodu, hetman z tyłu, a na końcu przekątnej pole obok króla przeciwnika. Jeśli na tej przekątnej stoi jeszcze twoja przeszkoda, broń jest naładowana, tylko zabezpieczona. Uwolnienie przekątnej zdejmuje zabezpieczenie.
+
+Ważne pole, czyli lokator w złym mieszkaniu.
+
+Piotr: Trzeci temat: uwolnienie ważnego pola. Tu nie ma żadnej linii?
+
+Ekspert: Tu nie chodzi o drogę, tylko o cel podróży. Masz w głowie gotowy obraz. Gdyby twój hetman stanął na tym jednym polu, byłby mat. Gdyby twój skoczek tam wskoczył, miałby widełki na króla i hetmana. Gdyby twój pion tam doszedł, zostałby hetmanem. Jest tylko jeden kłopot. Na tym polu już ktoś stoi. Ktoś twój.
+
+Piotr: Lokator.
+
+Ekspert: W zeszłym tygodniu lokator wyprowadzał się w najgorszym możliwym momencie. Dziś to ty musisz go wyprowadzić, i to szybko. Najlepiej tak, żeby wyprowadzka była jednocześnie szachem. Przeciwnik zajmuje się wtedy królem, a ty w następnym ruchu wprowadzasz nowego lokatora.
+
+Piotr: Daj przykład. Ale bez pól.
+
+Ekspert: Końcówka. Masz wolnego piona tuż przed polem przemiany. Na samym polu przemiany stoi twoja wieża. Weszła tam, żeby go wspierać, a teraz mu zasłania. Pion nie może iść, bo pion nie bije do przodu i niczego nie przeskakuje. Przeciwnik ustawił swoją wieżę za twoim pionem, na tej samej linii, i spokojnie czeka. Jeśli twoja wieża odejdzie zwykłym ruchem, jego wieża zbije piona.
+
+Piotr: A jeśli odejdzie z szachem?
+
+Ekspert: To przeciwnik musi bronić króla. W tym czasie pion robi krok i zostaje hetmanem. Wieża odeszła z tempem, a za to tempo kupiła hetmana. Niezły kurs wymiany.
+
+Druga scenka, w środku partii. Twój hetman mógłby dać mata na polu tuż przed królem przeciwnika. Ale na tym polu stoi twój skoczek. Skoczek odskakuje z szachem, przeciwnik musi odpowiedzieć, a hetman wchodzi na zwolnione pole. A jeśli skoczek nie ma szacha, rzuca się tam, gdzie można go zbić, ale gdzie grozi czymś tak poważnym, że bicie jest jedyną rozsądną odpowiedzią. Przeciwnik bierze skoczka. Ty bierzesz pole.
+
+Piotr: Ale na tym polu stała moja najlepsza figura. A ja ją wyrzucam.
+
+Ekspert: Ważne pola są zwykle zajęte przez dobre figury. Bo dobre figury stoją na ważnych polach. Tyle że pole jest ważniejsze od figury. Figura jest gościem. Pole jest adresem.
+
+Linia pionowa, czyli wieża za plecami.
+
+Piotr: I ostatni temat: uwolnienie linii pionowej. To brzmi jak otwarcie linii.
+
+Ekspert: Brzmi. Różnica jest ta sama co zawsze: czyja jest przeszkoda. Otwierając linię, usuwałeś piony, przede wszystkim jego. Tu na linii, po której jedzie twoja wieża, stoi twoja własna figura. Wieża jest za jej plecami i patrzy w te plecy.
+
+Piotr: Na przykład?
+
+Ekspert: Na przykład dwie wieże na jednej linii, a między nimi goniec. Albo wieża na otwartej linii, a przed nią skoczek, który pomógł jej tę linię zająć. Albo, najgroźniej: twoja wieża, przed nią twoja figura, a na końcu linii król przeciwnika. W takiej sytuacji przeciwnik powinien się bardzo bać, a bardzo często niczego nie podejrzewa. Między wieżą a królem coś stoi, więc w jego oczach król jest bezpieczny.
+
+Piotr: A potem ta figura w środku odchodzi.
+
+Ekspert: Z szachem z odsłony. To najczystsza postać uwolnienia. Szacha daje wieża, której przeciwnik nie liczył. A figura, która odeszła, ma ruch zupełnie za darmo. Może zbić hetmana. Może zaatakować inną figurę. Może sama dać drugiego szacha. Wtedy jest podwójny szach, przed którym nie ma zasłony ani bicia, bo nie da się zasłonić dwóch linii i zbić dwóch figur jednym ruchem. Jedyna obrona to ucieczka króla. Jeśli król nie ma dokąd uciec, partia się kończy.
+
+Piotr: A jeśli moją wieżę zasłania pion?
+
+Ekspert: Pion jest tu wyjątkowy. To jedyna figura, która z linii pionowej może zejść tylko biciem. Idąc prosto, wciąż stoi na tej samej linii, tylko trochę dalej. Dlatego zanim zaplanujesz uwolnienie linii przez piona, poszukaj mu czegoś do zbicia. Najlepiej czegoś, co i tak chciałeś zbić.
+
+Logika, czyli dlaczego to działa.
+
+Piotr: Zbierzmy to. Dlaczego uwolnienie działa?
+
+Ekspert: Z dwóch powodów. Pierwszy to arytmetyka. Jeden ruch, dwie aktywne figury: ta, która odchodzi, i ta, która ożywa. Przeciwnik odpowiada jednym ruchem na dwie groźby. Prędzej czy później jedna z nich przechodzi.
+
+Drugi powód jest psychologiczny. Przeciwnik, licząc zagrożenia, liczy figury, które mają drogę. Twojej wieży za twoim skoczkiem nie liczy, tak samo jak ty nie liczyłeś szafy w przedpokoju. Uwolnienie uderza tam, gdzie obrońca nie pilnuje, bo wydaje mu się, że nic tam nie ma.
+
+Piotr: A jeśli przeciwnik jest uważny?
+
+Ekspert: To niewiele mu pomaga, kiedy uwolnienie już nadchodzi. Uwolnienia z tempem nie da się zatrzymać dobrą wolą. Można je tylko uprzedzić, zanim się zacznie. O tym za chwilę.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej pozycji jest uwolnienie?
+
+Ekspert: Po zdaniu, które pojawia się w twojej głowie. Gdyby tylko. Gdyby tylko tego skoczka tu nie było. Gdyby tylko wieża mogła przejechać. Gdyby tylko to pole było wolne. Większość graczy wypowiada to zdanie, wzdycha i gra dalej. Ty od dziś traktujesz je jak dzwonek alarmowy.
+
+Piotr: A konkretniej?
+
+Ekspert: Konkretniej są cztery sygnały.
+
+Pierwszy: twoja figura dalekosiężna celuje w coś cennego, ale na jej drodze stoi twoja własna figura.
+
+Drugi: widzisz pole, na którym twoja figura dałaby mata albo widełki, ale to pole zajmuje twoja figura.
+
+Trzeci: figura, która zasłania, ma ruch z szachem, z biciem albo z groźbą. Wtedy uwolnienie jest za darmo.
+
+Czwarty: między twoją wieżą, gońcem albo hetmanem a królem przeciwnika stoi tylko jedna figura, i to twoja. To jest naładowana broń. Szukaj najlepszego ruchu tej jednej figury.
+
+Piotr: A jeśli figura, która zasłania, nie ma żadnego dobrego ruchu?
+
+Ekspert: Wtedy sprawdzasz ofiarę. Pytasz: gdzie mogę ją oddać tak, żeby przeciwnik musiał ją wziąć? I pamiętasz, że liczy się pole, które zwalnia, a nie pole, na które idzie.
+
+Kiedy to nie działa.
+
+Piotr: A kiedy uwolnienie zawodzi?
+
+Ekspert: W trzech sytuacjach. Po pierwsze: kiedy odchodzisz bez tempa. Przeciwnik dostaje ten jeden spokojny ruch i stawia coś na zwolnionej linii albo broni zwolnionego pola. Zrobiłeś miejsce, a on je zajął. Bardzo grzeczny gość.
+
+Po drugie: kiedy figura, która odeszła, czegoś pilnowała. Wiele figur ma dwa zadania naraz. Twój skoczek zasłaniał wieżę, ale bronił też twojego piona albo pola obok twojego króla. Odchodzi z szachem, przeciwnik się broni, a potem spokojnie bierze to, czego skoczek już nie pilnuje.
+
+Po trzecie, i to jest najbardziej podstępne: przeszkoda działa w obie strony. Twój skoczek zasłaniał twoją wieżę przed jego królem. Ale może zasłaniał też twojego króla przed jego gońcem albo wieżą. Uwalniasz linię dla siebie, a ona okazuje się wolna także dla niego. I to on daje szacha pierwszy.
+
+Piotr: Czyli przed uwolnieniem patrzę na linię w obie strony.
+
+Ekspert: Linia nie wie, czyja jest. Ma dwa końce i na każdym ktoś może czekać.
+
+Strona broniącego.
+
+Piotr: A jeśli to przeciwnik ma figurę przed swoją wieżą?
+
+Ekspert: To jest moment, żeby się zatrzymać. Naładowana broń przeciwnika jest groźniejsza niż jego otwarty atak. Otwarty atak widać. Tej broni nie widać, dopóki nie wystrzeli.
+
+Pierwsza zasada: nie stawiaj króla ani hetmana na linii, na której stoi jego figura dalekosiężna, nawet jeśli coś ją zasłania. Zasłona może zniknąć w każdej chwili, i to z szachem.
+
+Druga zasada: kiedy widzisz taką baterię, zapytaj, dokąd jego zasłaniająca figura może odejść z tempem. Jeśli ma takie pole, odbierz jej je. Postaw tam coś swojego albo weź to pole pod obronę.
+
+Trzecia zasada: jeśli nie możesz uciec z linii, postaw na niej własny mur, bliżej swojego króla. Wtedy nawet gdy jego figura odejdzie, linia zostanie zamknięta. O murach porozmawiamy jeszcze w piątym wykładzie, tylko z drugiej strony barykady.
+
+Piotr: Czyli obrońca znowu liczy czas.
+
+Ekspert: Obrońca zawsze liczy czas. A tutaj dodatkowo liczy figury, których nie widać.
+
+Wiedeń, czyli jedenaście ruchów.
+
+Piotr: Opowiedz jakąś historię.
+
+Ekspert: Wiedeń, rok tysiąc dziewięćset dziesiąty. Dwóch młodych mistrzów, którzy obaj przejdą do historii. Białymi gra Richard Réti, później jeden z ojców szkoły hipermodernistycznej. Czarnymi Ksawery Tartakower, erudyta i mistrz aforyzmu, który w latach trzydziestych będzie grał w barwach Polski. Przypisuje mu się zdanie, że partię wygrywa ten, kto popełni przedostatni błąd.
+
+Piotr: Kto go popełnił tego dnia?
+
+Ekspert: Zaraz się okaże. Partia jest krótka. Piony w centrum szybko znikają z szachownicy. Hetman Tartakowera wyskakuje wcześnie, odbiera piona i rozsiada się na środku szachownicy. Jego król zostaje na polu wyjściowym. Réti roszuje długo. Jego wieża staje na linii de, tuż obok czarnego króla. Ale na tej linii, przed wieżą, stoją jeszcze dwie białe figury: goniec i hetman.
+
+I wtedy Tartakower bierze białego skoczka. Wygląda to na czysty zysk. Réti odpowiada ruchem, o którym szachiści opowiadają sobie do dziś. Jego hetman jedzie po linii de do samego końca, na pole tuż obok czarnego króla, i daje szacha. Hetman stoi bez żadnej obrony. Król musi go zbić. I zbijając, staje dokładnie na linii de.
+
+Piotr: Na linii wieży.
+
+Ekspert: Na linii wieży. Ale między wieżą a królem wciąż stoi biały goniec. I teraz zaczyna się nasz temat. Goniec schodzi z linii, i to tak, że sam daje szacha. Wieża za nim też daje szacha, bo linia jest wolna. Podwójny szach. Nie da się go zasłonić ani zbić obu figur naraz. Król musi uciekać.
+
+Piotr: Dokąd?
+
+Ekspert: Ma dwie drogi i obie prowadzą do tego samego miejsca. Jeśli wróci na swoje stare pole, wieża wjeżdża na koniec linii i daje mata. Tartakower wybiera drugą drogę, w stronę skrzydła hetmańskiego. Wtedy goniec robi jeszcze jeden krok i staje dokładnie tam, gdzie przed chwilą zginął biały hetman. Mat. Jedenaście ruchów.
+
+Piotr: Czyli hetman oddał się tylko po to, żeby ściągnąć króla na linię.
+
+Ekspert: To zaciągnięcie, o którym porozmawiamy w następnym wykładzie. Ale zobacz, kto zadał decydujący cios. Nie hetman. Goniec, który przez całą partię zasłaniał własną wieżę. Wystarczyło, że zszedł z drogi we właściwym momencie i z szachem. To uwolnienie linii pionowej w najczystszej postaci.
+
+Piotr: A ten przedostatni błąd?
+
+Ekspert: Formalnie aforyzm się zgadza. Ostatni błąd popełnił Tartakower, kiedy wziął skoczka. Przedostatni, na pozór, popełnił Réti, kiedy tego skoczka zostawił. Tyle że zostawił go celowo. Okazuje się, że przedostatni błąd można popełnić z premedytacją.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: najtrudniej zauważyć przeszkodę, która nosi twoje barwy.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: która moja figura przeszkadza innej mojej figurze?
+
+Drugie: czy może zejść z drogi z szachem, z biciem albo z groźbą?
+
+Trzecie: a jeśli nie może, czy opłaca się ją oddać za pole, które zwolni?
+
+W skrócie.
+
+Ekspert: Podsumujmy. W uwolnieniu przeszkoda jest twoja własna, dlatego tak łatwo jej nie zauważyć, i ty, i przeciwnik. Przesunąć ją jest łatwo. Trudno zrobić to bez straty czasu. Dlatego figura schodzi z drogi z tempem: z szachem, z biciem albo z groźbą. A kiedy nie może, oddajesz ją, bo jest warta tyle, ile pole, które zwalnia. Linia pozioma to most między skrzydłami. Przekątna to lufa gońca z korkiem. Ważne pole to adres, pod którym mieszka nie ten lokator. Linia pionowa to wieża, która patrzy w plecy własnej figury. Za każdym razem jeden ruch uruchamia dwie figury. I za każdym razem patrz na linię w obie strony. W następnym wykładzie to ty zdecydujesz, gdzie stanie figura przeciwnika.
+
+Piotr: Czyli w skrócie: zanim zacznę przestawiać jego meble, sprawdzam, czy moja szafa nie stoi mi w przedpokoju.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład trzeci. Zaciągnięcie, czyli figura tam, gdzie ty chcesz.
+
+Magnes.
+
+Piotr: Ekspercie, w zeszłym tygodniu obiecałeś, że dziś to ja zdecyduję, gdzie stanie figura przeciwnika. Brzmi jak oszustwo.
+
+Ekspert: Brzmi jak oszustwo, a jest zwykłym zaproszeniem. Tyle że takim, którego nie da się odrzucić.
+
+Piotr: Na mojej liście jest siedem tematów z zaciągnięciem. Pod związanie, w matową sieć, na linię ataku, pod widełki skoczkowe, pod uderzenie po linii, pod uderzenie nadciągającej figury i pod widełki hetmańskie. Siedem!
+
+Ekspert: Siedem zakończeń i jeden początek. Początek zawsze jest taki sam. Masz w głowie gotowy cios: widełki, związanie, mata. Wszystko się zgadza, tylko jedna figura przeciwnika stoi nie tam, gdzie powinna. O jedno pole za daleko. O jedną linię obok. Zaciągnięcie to sztuka przestawienia jej o to jedno pole. Jego rękami, ale według twojego planu.
+
+Piotr: Jak to: jego rękami?
+
+Ekspert: Dajesz mu coś, co musi wziąć. Najczęściej figurę, postawioną dokładnie na polu, na którym chcesz mieć jego figurę. On ją bierze i jego figura staje tam, gdzie ją zaprosiłeś. Twoja ofiara działa jak magnes. Przyciąga to, co cię interesuje, w miejsce, które wybrałeś.
+
+Piotr: W pierwszym wykładzie mówiłeś, że zaciągnięcie i odciągnięcie bywają tym samym ruchem.
+
+Ekspert: I podtrzymuję. Różnica leży w pytaniu. Odciągnięcie pyta: skąd ma odejść? Zaciągnięcie pyta: dokąd ma przyjść? Dziś obchodzi nas tylko to drugie. Nie interesuje cię, czego ta figura pilnowała. Interesuje cię pole, na którym skończy.
+
+Myśleć od końca.
+
+Piotr: Skąd mam wiedzieć, dokąd ją zaciągnąć?
+
+Ekspert: Z końca. I to jest najważniejsza umiejętność w tym wykładzie. Większość graczy myśli od początku: mam taki ruch, potem on zrobi to, potem ja tamto. Przy zaciągnięciu myśli się od końca. Najpierw widzisz cios. Potem pytasz, czego mu brakuje. A brakuje zawsze tego samego: jego figura stoi o krok od właściwego miejsca.
+
+Piotr: Czyli najpierw obraz, potem droga.
+
+Ekspert: Najpierw meta, potem trasa. Wyobraź sobie, że chcesz dać widełki skoczkiem. Twój skoczek miałby piękny skok, który atakuje dwa pola naraz. Na jednym stoi jego hetman. Na drugim nie stoi nic. Król jest obok. Gdyby król stał na tym drugim polu, wygrywałbyś hetmana. Pytanie: czy możesz go tam zaprosić?
+
+Piotr: Szachem?
+
+Ekspert: Szachem, ofiarą, a najlepiej jednym i drugim naraz. Stawiasz figurę na tym właśnie polu, z szachem. Król nie ma wyboru, musi ją zbić. I staje dokładnie tam, gdzie chciałeś.
+
+Propozycja nie do odrzucenia.
+
+Piotr: A jeśli przeciwnik po prostu nie weźmie?
+
+Ekspert: To jest cała sztuka. Zaciągnięcie działa tylko wtedy, kiedy przeciwnik musi przyjąć zaproszenie. Albo dlatego, że to jedyny ruch, bo dajesz szacha i bicie jest jedyną obroną. Albo dlatego, że odmowa kosztuje go jeszcze więcej, na przykład mata albo hetmana.
+
+Piotr: A jeśli może zbić inną figurą?
+
+Ekspert: Wtedy sprawdź, która figura przyjdzie na twoje pole. Zaproszenie ma adresata. Jeśli chciałeś zaprosić króla, a zbija skoczek, to przyszedł nie ten gość. Czasem twój cios działa i na skoczka. Częściej nie. Dlatego dobre zaciągnięcie ma tylko jednego możliwego gościa. Najlepiej króla, bo król na szach musi odpowiedzieć i ma najmniej możliwości.
+
+Piotr: Dlaczego akurat król jest najczęstszym celem?
+
+Ekspert: Z trzech powodów. Pierwszy: król musi odpowiedzieć na szach, więc najłatwiej go zmusić. Drugi: król ma najmniej możliwości. Nie zasłoni się sam, nie odda się za nic, może tylko zbić albo uciec. Trzeci: z królem w złym miejscu nie kończy się jakaś wymiana. Kończy się partia. A zaraz po nim najczęstszym celem jest hetman, bo jest najcenniejszą figurą, którą da się wygrać.
+
+Król w matowej sieci.
+
+Piotr: Zacznijmy od króla. Zaciągnięcie króla w matową sieć.
+
+Ekspert: To najbardziej widowiskowy z tematów. Masz obraz mata: kilka twoich figur pilnuje wszystkich pól wokół jakiegoś miejsca. Ale król nie stoi w tym miejscu. Stoi obok, bezpieczny. Wtedy oddajesz coś na polu w środku twojej sieci. Król bierze i wchodzi do pułapki.
+
+Piotr: Jak mysz do pułapki po ser.
+
+Ekspert: Z tą różnicą, że mysz ma wybór. Król, któremu dajesz szacha, nie ma. Mysz wchodzi z chciwości. Król wchodzi z obowiązku.
+
+Piotr: A jeśli sieć nie jest gotowa?
+
+Ekspert: Wtedy zaczyna się polowanie. Zaciągasz króla krok po kroku, szach za szachem, coraz dalej od jego obrońców i coraz bliżej twoich figur. Każdy szach to zaproszenie o jedno pole dalej. Król, który stał bezpiecznie za pionami, nagle wędruje przez środek szachownicy, a jego własne figury patrzą na to z daleka i nie mogą nic zrobić. Na końcu tej opowieści pokażę ci najsłynniejszy spacer króla w historii.
+
+Piotr: Kiedy takie polowanie się udaje?
+
+Ekspert: Kiedy masz więcej figur blisko króla niż on obrońców. I kiedy każdy twój ruch jest szachem. Polowanie z przerwą na oddech to zwykle polowanie przegrane. Król, któremu dasz jeden wolny ruch, ucieka albo chowa się za swoimi figurami.
+
+Na linię ataku.
+
+Piotr: Drugi temat o królu: zaciągnięcie na linię ataku.
+
+Ekspert: Tu nie chodzi o pole, tylko o linię. Masz wieżę, gońca albo hetmana, które patrzą wzdłuż jakiejś linii. Na tej linii nie ma jego króla. Stoi obok. Gdyby był na tej linii, miałbyś szacha z odsłony, podwójnego szacha albo związanie. Więc zapraszasz go na tę linię.
+
+Piotr: To brzmi znajomo.
+
+Ekspert: Bo słyszałeś to w zeszłym tygodniu. Réti oddał hetmana tuż obok czarnego króla. Król go zbił i stanął na linii, po której patrzyła biała wieża. Wtedy goniec zszedł z tej linii z szachem i był podwójny szach, a za chwilę mat. To była partia o uwolnieniu, ale zaczęła się od zaciągnięcia. Hetman był magnesem. Linia wieży była celem.
+
+Piotr: Czyli tematy się łączą.
+
+Ekspert: Tematy zawsze się łączą. Lista dzieli je na działy, bo tak łatwiej trenować. Kombinacja nie czyta listy. Na końcu cyklu poświęcimy temu cały wykład.
+
+Pod związanie.
+
+Piotr: Trzeci temat: zaciągnięcie pod związanie.
+
+Ekspert: Związanie to dwie figury przeciwnika na jednej linii, jedna przed drugą, i twoja figura dalekosiężna, która w nie celuje. Ta z przodu nie może odejść, bo odsłoniłaby tę z tyłu. Najmocniej, kiedy z tyłu stoi król. Wtedy figura z przodu nie może odejść w ogóle, bo zabraniają tego przepisy.
+
+Piotr: I zaciągam figurę do związania.
+
+Ekspert: Albo figurę z przodu, albo tę z tyłu. Scenka pierwsza: jego hetman stoi bezpiecznie z boku. Ty oddajesz figurę na polu, które leży na jednej linii z jego królem. Hetman bierze. I teraz stoi na linii między twoim gońcem a własnym królem. Goniec przypina go jak motyla do tablicy. Hetman za gońca, a do tego zwykle wraca ci figura, którą oddałeś.
+
+Scenka druga, odwrotna. Jego figura stoi na linii twojej wieży, ale za nią nie ma nic ważnego. Więc szachem zapraszasz króla na to puste miejsce za nią. Od tej chwili figura z przodu jest przybita.
+
+Piotr: Za każdym razem chodzi o to, żeby dwie jego figury stanęły w jednym rzędzie.
+
+Ekspert: Za każdym razem. Twoja wieża czy goniec już patrzą. Brakuje tylko, żeby on ustawił się w kolejce.
+
+Pod uderzenie po linii.
+
+Piotr: A uderzenie po linii? To nie to samo co związanie?
+
+Ekspert: Pokrewne. W związaniu figura z przodu jest słabsza i nie może odejść. W uderzeniu po linii z przodu stoi figura cenniejsza, najczęściej król albo hetman. Atakujesz ją, ona musi zejść z linii, a ty bierzesz to, co stało za nią. Albo uderzasz po linii w dwie figury, które stoją na niej obie i obie są bez obrony.
+
+Piotr: I znowu zapraszam jego figury na jedną linię.
+
+Ekspert: Znowu. Typowa scenka z końcówki: jego król i jego wieża stoją blisko siebie, ale nie w jednym rzędzie. Twoja wieża czeka. Oddajesz piona albo dajesz szacha tak, że król musi stanąć na tej samej linii co jego wieża. Twoja wieża daje szacha z daleka, król schodzi z linii, a wieża przeciwnika spada.
+
+Piotr: Prosta geometria.
+
+Ekspert: Szachy to w połowie geometria, a w połowie przekonywanie przeciwnika, żeby jej nie zauważył.
+
+Skoczkowe widełki.
+
+Piotr: Widełki skoczkowe. Tego się zawsze boję.
+
+Ekspert: Słusznie. Skoczek to jedyna figura, która nie porusza się po liniach. Dlatego jego ataki najtrudniej zobaczyć. Ludzkie oko śledzi linie proste. Skok skoczka jest krzywy i oko go gubi.
+
+Piotr: Jest na to jakiś sposób?
+
+Ekspert: Jest jedna bardzo prosta reguła, którą warto nosić w kieszeni. Skoczek zawsze skacze na pole innego koloru niż to, na którym stoi. Więc wszystko, co atakuje jednocześnie, stoi na polach jednego koloru. Jeśli jego król i hetman stoją na polach różnych kolorów, żaden skoczek na świecie nie da im widełek. Jeśli stoją na polach tego samego koloru, zaczynasz się rozglądać.
+
+Piotr: A jeśli stoją na różnych kolorach?
+
+Ekspert: To jedna z nich musi się przesunąć. Właśnie po to jest zaciągnięcie. Oddajesz coś z szachem i król przechodzi na pole koloru, na którym stoi jego hetman, w zasięgu twojego skoczka. Albo oddajesz coś hetmanowi, a hetman, zbijając, staje na polu, które twój skoczek widzi razem z królem.
+
+Piotr: I wtedy skoczek skacze.
+
+Ekspert: Skacze, daje szacha i zabiera hetmana. A ty odzyskujesz z nawiązką to, co oddałeś na zaproszenie. Zauważ, że cała ofiara była po to, żeby jego figura zrobiła jeden krok. Na szachownicy jeden krok potrafi kosztować hetmana.
+
+Hetmańskie widełki.
+
+Piotr: A widełki hetmańskie?
+
+Ekspert: To najczęstsza broń taktyczna w prawdziwych partiach. Częstsza niż skoczek. Hetman patrzy w osiem stron naraz, więc szach hetmanem bardzo często atakuje przy okazji coś jeszcze. Angielski arcymistrz John Nunn sformułował zasadę, którą warto powtarzać przy każdej partii: luźne figury odpadają.
+
+Piotr: Luźne, czyli?
+
+Ekspert: Bez obrony. Figura, której nikt nie broni, jest zaproszeniem dla hetmana. Wystarczy, że jego król i luźna figura znajdą się w zasięgu jednego ruchu twojego hetmana. Szach, król się rusza, hetman bierze luźną figurę.
+
+Piotr: Gdzie tu zaciągnięcie?
+
+Ekspert: Bardzo często król stoi tak, że hetman nie może dać szacha, który jednocześnie atakuje luźną figurę. Brakuje jednego pola. Wtedy oddajesz coś z szachem, król bierze i staje na nowym polu. A z tego nowego pola szach hetmanem trafia przy okazji w luźną figurę. Albo zapraszasz jego figurę w miejsce, w którym nikt jej nie broni. Bierze twoją ofiarę i w tej samej chwili staje się luźna.
+
+Piotr: Czyli figura, która właśnie coś zbiła, może być luźna.
+
+Ekspert: Bardzo często jest. Figura, która zbiła, stoi na nowym polu, gdzie nikt się nią nie opiekuje. Jest jak turysta, który zszedł ze szlaku po darmowe jagody.
+
+Nadciągająca figura.
+
+Piotr: Został jeszcze jeden temat: pod uderzenie nadciągającej figury. Co to znaczy nadciągającej?
+
+Ekspert: Takiej, która jeszcze nie bierze udziału w akcji, ale może wejść jednym ruchem i uderzyć w dwie rzeczy naraz. Najczęściej to pion. Zapraszasz dwie figury przeciwnika tak, że stoją w jednym rzędzie, z jednym pustym polem pomiędzy nimi. Twój pion wchodzi tuż pod to puste pole i bije ukosem w obie strony naraz. To są widełki pionowe, najtańsza broń na szachownicy.
+
+Piotr: Pion na dwie figury.
+
+Ekspert: Pion na dwie figury, a każda z nich jest warta więcej niż on. Zaciągasz jedną z nich na właściwe pole, a pion wchodzi na scenę. Ale nadciągać może też goniec, wieża, a nawet twój król w końcówce. Zasada jest zawsze ta sama. Zaciągnięcie przygotowuje figurę przeciwnika. Twoja figura przyjeżdża na gotowe.
+
+Piotr: Czyli przeciwnik sam ustawia się pod cios.
+
+Ekspert: Przeciwnik ustawia się tam, gdzie każe mu twój szach albo twoja ofiara. Kiedy już tam stoi, wystarczy podejść.
+
+Logika, czyli dlaczego to działa.
+
+Piotr: Spróbujmy zebrać. Dlaczego zaciągnięcie działa?
+
+Ekspert: Bo zabiera przeciwnikowi wybór. W normalnej partii każda jego figura stoi tam, gdzie on chciał. Przeciwnik pilnuje, żeby jego figury nie stały w szeregu, żeby król i hetman nie były na polach dla twojego skoczka, żeby król nie siedział w sieci. Zaciągnięcie wyłącza tę ostrożność. Ty wybierasz pole, a on, wymuszony szachem albo groźbą, sam na nie wchodzi.
+
+Drugi powód: zaciągnięcie buduje cios z jego figur. Masz w ręku tylko połowę obrazu, a resztę dokłada przeciwnik. Dlatego tak trudno go przewidzieć. Patrząc na pozycję przed ofiarą, nie widać żadnych widełek, żadnego związania. One powstają dopiero wtedy, kiedy przeciwnik wykona swój ruch.
+
+Piotr: Czyli przeciwnik sam kończy twoją kombinację.
+
+Ekspert: Grzecznie i pod przymusem. Najlepsze kombinacje wyglądają tak, jakby przeciwnik współpracował.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej partii jest zaciągnięcie?
+
+Ekspert: Po słowach „prawie” i „o jedno pole”. Widzisz cios, który prawie działa. Prawie widełki. Prawie mat. Prawie związanie. Brakuje jednego pola. To jest twój pierwszy sygnał.
+
+Drugi: jego król i hetman stoją na polach tego samego koloru, blisko siebie. Albo dwie jego figury stoją w zasięgu jednego twojego skoku czy jednej linii.
+
+Trzeci: masz w pozycji figurę, której przeciwnik nie może nie zbić, bo stoi z szachem obok jego króla.
+
+Czwarty: jego figury są luźne, bez obrony, a twój hetman jest w grze.
+
+Piąty: wokół jego króla masz więcej swoich figur niż on swoich obrońców.
+
+Piotr: A co wtedy robię?
+
+Ekspert: Zadajesz pytanie: dokąd? Dokąd musiałaby pójść jego figura, żeby mój cios działał? A potem drugie: czym mogę ją tam zaprosić tak, żeby nie mogła odmówić?
+
+Kiedy to nie działa.
+
+Piotr: A kiedy zaciągnięcie zawodzi?
+
+Ekspert: Najczęściej w czterech sytuacjach. Po pierwsze: przeciwnik może odmówić. Twoja ofiara nie daje szacha, nie grozi niczym poważnym i można ją zostawić. Wtedy oddałeś materiał, a on zajmuje się swoimi sprawami.
+
+Po drugie: przychodzi nie ten gość. Ofiarę bierze inna figura, niż chciałeś. Zapraszałeś króla, a bije skoczek, z którym twój cios nie działa.
+
+Po trzecie: przeciwnik ma ruch pośredni. Zamiast od razu brać, sam daje szacha albo zbija coś twojego. Twoja ofiara nadal stoi do wzięcia, ale pozycja już jest inna i twój obraz się rozsypał.
+
+Po czwarte: po zaciągnięciu cios nie działa, bo jest jeszcze jeden obrońca, którego nie zauważyłeś. Widełki są, ale skoczek, który je daje, zostaje zbity. Związanie jest, ale związana figura jest broniona drugi raz.
+
+Piotr: Czyli muszę widzieć obraz końcowy bardzo dokładnie.
+
+Ekspert: Musisz zobaczyć cały obraz końcowy, z wszystkimi figurami. Zaciągnięcie to kosztowny zakup. Najpierw przeczytaj umowę do końca.
+
+Strona broniącego.
+
+Piotr: A jak się przed tym bronić?
+
+Ekspert: Polskie przysłowie mówi, że darowanemu koniowi nie zagląda się w zęby. W szachach zagląda się zawsze. Zwłaszcza darowanemu skoczkowi.
+
+Zanim weźmiesz cokolwiek, co ci podarowano, zadaj sobie pytanie: gdzie stanie moja figura po biciu? Nie co zyskuję, tylko gdzie będę stał. Czy po biciu mój król będzie na linii jego wieży? Czy mój hetman stanie na jednej linii z królem? Czy król i hetman będą na polach jednego koloru, w zasięgu jego skoczka? Jeśli odpowiedź brzmi tak, prezent ma haczyk.
+
+Piotr: A jeśli muszę wziąć, bo to szach?
+
+Ekspert: Wtedy sprawdź, czy możesz wziąć inną figurą. Czasem to ty decydujesz, kto przyjmie zaproszenie. I ogólna zasada na całą partię: nie trzymaj luźnych figur, a króla i hetmana nie stawiaj w zasięgu jednego skoku. Ostrożny gracz nie potrzebuje bronić się przed zaciągnięciem, bo przeciwnik nie ma czego dokończyć.
+
+Londyn, czyli spacer króla.
+
+Piotr: Obiecałeś najsłynniejszy spacer króla.
+
+Ekspert: Londyn, rok tysiąc dziewięćset dwunasty. Klub szachowy w londyńskim City. Dwóch graczy siada do szybkiej partii towarzyskiej. Białymi gra Edward Lasker, inżynier i silny mistrz, którego nie należy mylić z mistrzem świata Emanuelem Laskerem. Czarnymi George Thomas, późniejszy mistrz Wielkiej Brytanii w szachach. Thomas był też jednym z najlepszych badmintonistów swoich czasów. Najważniejsze męskie trofeum drużynowe w badmintonie do dziś nazywa się Pucharem Thomasa.
+
+Piotr: Sportowiec. Czyli szybki na nogach.
+
+Ekspert: Tego dnia jego król miał się nachodzić. Czarni zroszowali krótko. Król siedzi w rogu za pionami, a obok niego stoi czarny goniec, który go osłania. Lasker ustawia skoczka tuż przed czarnym obozem. Hetman białych podjeżdża z boku pod królewskie skrzydło. I wtedy Lasker oddaje hetmana. Bije piona tuż obok czarnego króla, z szachem. Król musi go zbić.
+
+Piotr: I jest bez hetmana.
+
+Ekspert: Jest bez hetmana, ale król stoi teraz o krok przed swoimi pionami, wyciągnięty z rogu. Zaczyna się polowanie. Skoczek bierze czarnego gońca, który bronił króla, i jednocześnie odsłania białego gońca. Podwójny szach. Zauważ, to jest uwolnienie przekątnej z zeszłego tygodnia. Król musi uciekać do przodu. Drugi skoczek daje szacha. Król idzie dalej, coraz dalej od domu. Teraz szachy dają piony. Jeden, potem drugi. Każdy szach to zaproszenie o jedno pole dalej. Goniec daje szacha. Wieża daje szacha.
+
+Piotr: A król idzie i idzie.
+
+Ekspert: Przechodzi przez całą szachownicę. Z własnego rogu, przez środek, aż na ostatnią linię białych, na pole tuż obok białego narożnika. Stoi w obozie przeciwnika, otoczony białymi figurami, a jego własne figury zostały daleko w tyle. Wszystkie żywe i zdrowe, i wszystkie bezużyteczne.
+
+Piotr: I jak się kończy?
+
+Ekspert: Najpiękniej, jak się da. Lasker robi ruch własnym królem. Biały król schodzi z ostatniej linii i odsłania wieżę, która stoi na drugim końcu tej linii. Szach z odsłony. Czarny król nie ma już dokąd iść. Mat ruchem króla, w osiemnastym ruchu partii.
+
+Piotr: Czyli hetman był magnesem, a każdy następny szach przyciągał króla dalej.
+
+Ekspert: Dokładnie tak. Jedna ofiara wyciągnęła króla z domu. Potem wystarczyło, żeby żaden ruch białych nie był spokojny. Od ofiary hetmana do mata każdy ruch białych był szachem. Czarny król ani razu nie dostał oddechu.
+
+Piotr: Biedny badmintonista.
+
+Ekspert: Na pocieszenie: na korcie badmintonowym to on przez lata przeganiał rywali od narożnika do narożnika. Każdy ma swój kort.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: najpierw wybierz pole, potem zaproś na nie gościa.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: który mój cios prawie działa i której jego figurze brakuje jednego pola?
+
+Drugie: czym mogę ją tam zaprosić tak, żeby nie mogła odmówić? Szach, ofiara, groźba.
+
+Trzecie: czy po jej przyjściu cios działa naprawdę, ze wszystkimi figurami na szachownicy?
+
+W skrócie.
+
+Ekspert: Podsumujmy. Zaciągnięcie pyta: dokąd? Myślisz od końca. Najpierw widzisz cios, potem szukasz figury przeciwnika, której brakuje jednego pola. Zaproszenie musi być nie do odrzucenia, najczęściej szach albo ofiara, której nie można nie zbić. I musi przyjść właściwy gość. Król idzie w matową sieć albo na linię twojej wieży. Figury stają w jednym rzędzie pod związanie albo pod uderzenie po linii. Skoczek bije figury na polach jednego koloru. Hetman zbiera luźne figury. A pion albo inna figura nadciąga na gotowe. Broniąc się, zaglądaj darowanemu koniowi w zęby. W następnym wykładzie pytanie się odwróci. Nie: dokąd ma przyjść? Tylko: skąd ma odejść?
+
+Piotr: Czyli w skrócie: jeśli jego figura stoi o jedno pole od mojego ciosu, to ją na to pole zapraszam. Tak, żeby nie mogła odmówić.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład czwarty. Odciągnięcie, czyli strażnik z dwoma zadaniami.
+
+Skąd, nie dokąd.
+
+Piotr: Ekspercie, w zeszłym tygodniu zapraszaliśmy figury przeciwnika tam, gdzie chcieliśmy. Dziś odciągnięcie. Rozumiem, że teraz je wypraszamy?
+
+Ekspert: Dokładnie. Ten sam ruch może być raz zaproszeniem, a raz wyproszeniem. Różnica leży w pytaniu. Zaciągnięcie pytało: dokąd ma przyjść? Odciągnięcie pyta: skąd ma odejść? Nie obchodzi cię, gdzie skończy jego figura. Może stanąć na najpiękniejszym polu szachownicy. Ważne, że przestała stać tam, gdzie stała.
+
+Piotr: Dlaczego to takie ważne, gdzie stała?
+
+Ekspert: Bo czegoś pilnowała. Każda figura w obronie ma swoje zadanie. Broni pola, linii albo innej figury. Dopóki stoi na miejscu, zadanie jest wykonane. Kiedy odejdzie, zadanie zostaje bez wykonawcy. A ty czekasz właśnie na tę chwilę.
+
+Piotr: To czemu po prostu jej nie zbiję?
+
+Ekspert: Jeśli możesz, zbij. Zbicie obrońcy to najprostsza wersja tego pomysłu i nikt nie da ci za nią medalu, ale punkt się liczy. Odciągnięcie zaczyna się wtedy, kiedy obrońcy nie da się zbić, bo jest za silny, za dobrze broniony albo za daleko. Wtedy nie walczysz z nim. Dajesz mu inne zajęcie.
+
+Piotr: Na mojej liście jest siedem tematów. Odciągnięcie od obrony ważnej linii, od obrony ósmej linii, od obrony innej figury, od obrony ważnego pola, odciągnięcie pionów, odciągnięcie figury wiążącej i odblokowanie drogą odciągnięcia.
+
+Ekspert: Siedem różnych rzeczy, których można pilnować. Ale strażnik zawsze jest ten sam. I zawsze ma ten sam problem: ma więcej obowiązków, niż jest w stanie wykonać naraz.
+
+Lista obowiązków.
+
+Piotr: Jak mam znaleźć takiego strażnika?
+
+Ekspert: Liczysz obowiązki. To jest najważniejsza czynność w tym wykładzie, ważniejsza od samych ofiar. Bierzesz każdą figurę przeciwnika, która stoi w obronie, i pytasz: czego ona pilnuje? Jednej rzeczy? To dobrze opłacany pracownik na jednym etacie i zostawiasz go w spokoju. Dwóch rzeczy naraz? To jest twój człowiek.
+
+Piotr: Dlaczego dwóch?
+
+Ekspert: Bo figura może w danej chwili stać tylko w jednym miejscu. Jeśli pilnuje dwóch rzeczy, wystarczy, że zmusisz ją do wykonania jednego zadania, a drugie zostaje porzucone. To jak bramkarz, w którego stronę lecą dwie piłki naraz. Może obronić jedną. Którą wybierze, to już jego problem. Ty strzelasz drugą.
+
+Piotr: Szachiści mówią na to przeciążenie.
+
+Ekspert: Mówią. I to dobre słowo. Przeciążony obrońca wygląda zupełnie normalnie. Stoi spokojnie, wszystko pilnuje, pozycja jest w porządku. Przeciążenie widać dopiero wtedy, kiedy ktoś mu doda jeszcze jedno zadanie. Wtedy się okazuje, że całą obronę trzymał jeden pracownik, który od dawna robił za trzech.
+
+Piotr: A jeśli obrońca ma tylko jedno zadanie?
+
+Ekspert: Wtedy często i tak da się go odciągnąć, tylko trudniej. Dajesz mu drugie zadanie sam. Szach, który musi zasłonić. Figurę, którą musi zbić, bo inaczej straci coś większego. Groźbę, na którą musi zareagować. W ten sposób sam robisz z niego przeciążonego.
+
+Jak odciągnąć.
+
+Piotr: Jakie są sposoby?
+
+Ekspert: Cztery, od najgrzeczniejszego do najbrutalniejszego. Pierwszy: atak. Atakujesz obrońcę, najlepiej czymś tanim, na przykład pionem. Musi odejść, bo inaczej zginie. Odchodzi i przestaje pilnować. Drugi: propozycja wymiany. Stawiasz swoją figurę naprzeciw jego obrońcy. Jeśli wymieni, obrońca znika z planszy. Jeśli nie wymieni, musi odejść.
+
+Trzeci: szach. Twój szach zmusza go, żeby zasłonił króla albo zbił figurę, która szachuje. I tu jest piękna rzecz. Obrońca, który zasłania króla, staje na nowym polu. Często zupełnie bezużytecznym.
+
+Czwarty, najostrzejszy: ofiara. Oddajesz figurę dokładnie tam, gdzie obrońca musi ją zbić. Zbija i jest już gdzie indziej. A ty w następnym ruchu bierzesz to, czego pilnował.
+
+Piotr: Musi ją zbić? Nie może odmówić?
+
+Ekspert: To jest ten sam warunek co tydzień temu. Ofiara działa tylko wtedy, kiedy odmowa kosztuje więcej niż przyjęcie. Najlepsza ofiara odciągająca stawia obrońcę przed wyborem bez dobrego wyjścia. Weźmie, straci to, czego pilnował. Nie weźmie, straci to, co mu atakujesz.
+
+Piotr: I po odciągnięciu trzeba uderzyć od razu?
+
+Ekspert: Od razu. Odciągnięty obrońca bardzo chętnie wraca na swoje miejsce. Jeśli dasz mu choć jeden spokojny ruch, wróci i cała ofiara była na nic.
+
+Ósma linia.
+
+Piotr: Zacznijmy od klasyki. Odciągnięcie od obrony ósmej linii.
+
+Ekspert: Każdy szachista przegrał przynajmniej jedną partię w ten sposób. Twój król zroszował, stoi w rogu, przed nim trzy piony, nietknięte od początku partii. Bezpieczny jak w bunkrze. Tylko że bunkier nie ma tylnego wyjścia. Jeśli ciężka figura przeciwnika, wieża albo hetman, wjedzie na twoją ostatnią linię z szachem, król nie ma dokąd uciec. Własne piony zamykają mu drogę do przodu. Mat.
+
+Piotr: Więc ostatniej linii pilnuje wieża albo hetman.
+
+Ekspert: Właśnie. I tu wchodzi odciągnięcie. Ostatniej linii pilnuje zwykle jedna figura. Twoja wieża albo twój hetman. Wystarczy, że przeciwnik ją odciągnie. Oddaje coś, co ona musi zbić. Albo atakuje ją tak, że musi odejść. Albo daje jej zadanie gdzieś indziej. Ona odchodzi o jedno pole w bok i ostatnia linia stoi otworem.
+
+Piotr: Brzmi jak pułapka dla początkujących.
+
+Ekspert: Brzmi. Ale wpadają w nią również arcymistrzowie. Ostatnia linia jest jak dach. Nikt o nim nie myśli, dopóki nie zacznie przeciekać. Pod koniec tego wykładu opowiem ci o partii, w której przyszły mistrz świata rozbił ten dach jednym ruchem hetmana.
+
+Ważna linia.
+
+Piotr: A odciągnięcie od obrony ważnej linii? Czym to się różni od ostatniej?
+
+Ekspert: Ostatnia linia to tylko najsłynniejszy przypadek. Ważną linią może być każda droga, której pilnuje jedna figura. Na przykład linia, po której idzie twój wolny pion. Jego wieża stoi na tej linii i pilnuje pola przemiany. Jeśli ją odciągniesz, choćby na chwilę, pion wchodzi na ostatnią linię i zostaje hetmanem.
+
+Albo przekątna. Jego goniec stoi daleko, ale pilnuje jednej długiej przekątnej, a na tej przekątnej leży pole, na którym twój hetman dałby mata. Goniec wydaje się nieważny, bo stoi na uboczu. A w rzeczywistości trzyma całą obronę na jednej nitce.
+
+Piotr: I tę nitkę trzeba przeciąć.
+
+Ekspert: Nie musisz jej przecinać. Wystarczy, że odciągniesz rękę, która ją trzyma. Jeśli goniec musi zbić coś na innej przekątnej, przestaje pilnować tej, na której ci zależy. Linia zostaje bez opieki.
+
+Ważne pole.
+
+Piotr: Dalej: odciągnięcie figury od obrony ważnego pola.
+
+Ekspert: To samo, tylko jeszcze precyzyjniej. Nie cała linia, tylko jedno pole. Pole, na którym twój hetman dałby mata. Pole, na które twój skoczek wskoczyłby z widełkami. Pole, przez które twoja wieża wjechałaby do jego obozu. I jedna jego figura, która to pole broni.
+
+Piotr: Jak to rozpoznać?
+
+Ekspert: Bardzo prosto. Widzisz ruch, który byłby wspaniały, gdyby nie jedna figura przeciwnika, która to pole broni. Gdyby nie ten skoczek. Gdyby nie ten goniec. Pamiętasz zdanie z drugiego wykładu? Gdyby tylko. Tam przeszkadzała ci twoja figura i ją uwalniałeś. Tu przeszkadza jego figura i ją odciągasz.
+
+Piotr: Mam wrażenie, że wszystkie te wykłady opowiadają o tym samym.
+
+Ekspert: Bo opowiadają. Szachy mają mało pomysłów i bardzo dużo przebrań. Ale przebranie jest ważne. To po nim rozpoznajesz pomysł przy szachownicy.
+
+Obrona innej figury.
+
+Piotr: Następny temat: odciągnięcie od obrony innej figury.
+
+Ekspert: Tu chodzi o materiał. Jego figura jest atakowana, ale broniona. Jeśli ją zbijesz, on zbije z powrotem i nic się nie stanie. Ale obrońca jest jeden. Wystarczy go odciągnąć i figura, której bronił, wisi w powietrzu.
+
+Piotr: I znowu: najlepiej, jeśli obrońca broni dwóch rzeczy.
+
+Ekspert: Najlepiej. Bardzo typowa scenka: jego hetman broni jednocześnie swojej wieży i jakiegoś ważnego pola obok króla. Wygląda solidnie. Ty atakujesz wieżę jeszcze raz albo grozisz matem na tym polu. Hetman nie może zrobić obu rzeczy. Wybiera, a ty bierzesz to, czego nie wybrał.
+
+Piotr: A jak się sprawdza, czego broni hetman? On broni prawie wszystkiego.
+
+Ekspert: I właśnie dlatego hetman jest najczęściej przeciążonym obrońcą na szachownicy. Ponieważ broni prawie wszystkiego, gracze dają mu coraz więcej obowiązków. Aż w końcu jest jak kierownik, który zatwierdza wszystkie dokumenty w firmie. Wystarczy, że wyjdzie na chwilę na papierosa, i firma staje.
+
+Odciągnięcie pionów.
+
+Piotr: Odciągnięcie pionów. Piony też coś pilnują?
+
+Ekspert: I to bardzo sumiennie. Pion broni dwóch pól ukośnie przed sobą. Te dwa pola są zwykle bardzo ważne, bo pion przed królem broni pól, na które chciałyby wejść twoje figury. Ale pion ma jedną słabość, której figury nie mają. Kiedy bije, schodzi ze swojej linii i już nigdy na nią nie wraca.
+
+Piotr: Czyli odciągnięty pion jest odciągnięty na zawsze.
+
+Ekspert: Na zawsze. Figura może wrócić. Pion nie. Dlatego ofiara, która zmusza piona do bicia, często zostawia dziurę w obronie na resztę partii. Pole, którego pilnował, już nigdy nie będzie przez niego bronione.
+
+Piotr: A w końcówce?
+
+Ekspert: W końcówce jest najpiękniejsza wersja tego tematu, przełamanie. Posłuchaj. Trzy twoje piony stoją obok siebie, naprzeciw trzech jego pionów. Pion w pion, nikt nie może przejść. Wygląda na martwy remis. Wtedy twój środkowy pion idzie do przodu i daje się zbić. Jeden z jego pionów musi go zbić, bo inaczej twój pion przejdzie dalej. Zbijając, schodzi ze swojej linii. Teraz twój skrajny pion też idzie do przodu i też daje się zbić. Kolejny jego pion zostaje odciągnięty. A twój trzeci pion ma nagle wolną drogę do pola przemiany i nikt go już nie dogoni.
+
+Piotr: Dwa piony oddane, żeby trzeci został hetmanem.
+
+Ekspert: Każdy z nich odciągnął jednego strażnika. To jest odciągnięcie w najczystszej postaci. Żadnej figury, tylko piony, które poświęcają się po kolei, żeby jeden z nich doszedł do celu.
+
+Figura wiążąca.
+
+Piotr: Odciągnięcie figury wiążącej. To brzmi jak obrona, nie atak.
+
+Ekspert: To jest jedno i drugie. Związanie to jego figura, która przybija twoją figurę do czegoś cenniejszego. Twój skoczek nie może się ruszyć, bo za nim stoi twój hetman albo król. Związanie trwa tylko dopóty, dopóki figura wiążąca stoi na swojej linii.
+
+Piotr: Więc ją odciągam.
+
+Ekspert: Odciągasz albo dajesz jej zajęcie, przy którym musi zejść z linii. Atakujesz ją pionem. Proponujesz wymianę. Oddajesz jej coś, co musi zbić. W chwili, kiedy zejdzie z linii, twój skoczek odzyskuje wolność. A bardzo często odzyskuje ją z hukiem, bo przez cały czas związania stał na świetnym polu i tylko czekał, żeby skoczyć.
+
+Piotr: Jak pies na smyczy.
+
+Ekspert: Jak pies na smyczy, który przez pół partii patrzył na listonosza. Odciągasz rękę, która trzyma smycz. Listonosz ma problem.
+
+Odblokowanie.
+
+Piotr: I ostatni temat, trochę z innej parafii: odblokowanie drogą odciągnięcia.
+
+Ekspert: Z tej samej parafii, tylko z innego ołtarza. Masz wolnego piona. Przeciwnik postawił przed nim figurę. Najczęściej skoczka, bo skoczek blokuje najlepiej. Pion nie może iść, bo pion nie bije do przodu. Figura, która stoi przed pionem, to bloker. Jego jedynym zadaniem jest stać.
+
+Piotr: I trzeba go odciągnąć.
+
+Ekspert: Trzeba go zmusić, żeby zszedł z tego jednego pola. Ofiarą, którą musi zbić. Szachem, przy którym musi coś zasłonić. Atakiem na coś, czego tylko on może bronić. Bloker, który zszedł choćby na jeden ruch, otwiera pionowi drogę. A wolny pion, który ruszył, jest jak pociąg, który ruszył ze stacji. Bardzo trudno go potem zatrzymać.
+
+Piotr: A jeśli bloker ma tylko to jedno zadanie? Mówiłeś, że jednozadaniowców zostawiamy w spokoju.
+
+Ekspert: Bloker to szczególny przypadek. Ma jedno zadanie, ale za to absolutne. Jeśli dasz mu drugie, zostanie przeciążony natychmiast, bo nie może zrobić nic innego, nie schodząc z pola. Każda groźba, na którą bloker musiałby zareagować, jest dla niego dylematem. Dlatego blokera trzeba zawsze sprawdzić: co się stanie, jeśli zmuszę go do ruchu?
+
+Logika, czyli dlaczego to działa.
+
+Piotr: Spróbuj to zebrać. Dlaczego odciągnięcie działa?
+
+Ekspert: Bo obrona jest zawsze oszczędna. Przeciwnik nie ma nieograniczonej liczby figur. Każdą stawia tam, gdzie jest potrzebna, i często jedna figura pilnuje kilku rzeczy, bo innej figury do tego po prostu nie ma. Pozycja wygląda bezpiecznie, bo wszystko jest pilnowane. Ale wszystko jest pilnowane jeden raz, i to przez tych samych strażników.
+
+Odciągnięcie nie atakuje tego, czego strażnik pilnuje. Atakuje samego strażnika i jego czas. Dajesz mu więcej pracy, niż może wykonać w jednym ruchu. I wtedy cała konstrukcja obrony, która wyglądała jak forteca, okazuje się domkiem z kart. Wystarczy wyjąć jedną kartę.
+
+Piotr: Tę, która trzyma najwięcej.
+
+Ekspert: Tę, która ma najwięcej obowiązków. Bo to zawsze ta sama karta.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej partii jest odciągnięcie?
+
+Ekspert: Po tym, że jakaś figura przeciwnika pilnuje dwóch rzeczy naraz. To pierwszy i najważniejszy sygnał.
+
+Drugi: jego król stoi za nietkniętymi pionami, bez okienka, a ostatniej linii broni tylko jedna figura.
+
+Trzeci: twój cios byłby gotowy, gdyby nie jeden obrońca. Gdyby nie ten skoczek, gdyby nie ta wieża.
+
+Czwarty: twój wolny pion jest zablokowany przez jedną figurę.
+
+Piąty: twoja figura jest związana, a figura wiążąca ma jeszcze inne zadanie albo daje się zaatakować.
+
+Piotr: A co wtedy robię?
+
+Ekspert: Zadajesz pytanie przewodnie tego wykładu. Kto tu pilnuje i ile ma zadań? A potem drugie: czym mogę ten obowiązek mu odebrać? Atakiem, wymianą, szachem albo ofiarą.
+
+Kiedy to nie działa.
+
+Piotr: A kiedy odciągnięcie zawodzi?
+
+Ekspert: Najczęściej w czterech sytuacjach. Po pierwsze: obrońca nie jest sam. Liczyłeś, że pole pilnuje jedna figura, a pilnują dwie. Odciągasz pierwszą, a druga spokojnie wykonuje zadanie. Zanim cokolwiek oddasz, policz obrońców co do jednego.
+
+Po drugie: obrońca odchodzi z tempem. Zamiast po prostu zbić twoją ofiarę, zbija ją z szachem albo z groźbą, i ma czas wrócić na swoje miejsce, zanim ty uderzysz.
+
+Po trzecie: obrońca odmawia. Twoja ofiara nie była przymusowa. Zostawia ją w spokoju, nadal pilnuje swojego pola, a ty masz mniej materiału.
+
+Po czwarte: obrońca odchodzi, ale ty nie masz czym uderzyć. Pole jest wolne, linia otwarta, a twoich figur nie ma w pobliżu. Odciągnięcie, po którym nie ma ciosu, to tylko prezent dla przeciwnika.
+
+Piotr: Czyli najpierw muszę mieć gotowy cios, a dopiero potem odciągam.
+
+Ekspert: Zawsze w tej kolejności. Najpierw wiesz, co weźmiesz. Potem robisz miejsce, żeby to wziąć.
+
+Strona broniącego.
+
+Piotr: A jak się bronić przed odciągnięciem?
+
+Ekspert: Przede wszystkim nie dawaj jednej figurze dwóch zadań. Brzmi prosto, ale w praktyce oznacza to, że od czasu do czasu musisz zrobić ruch, który nic nie atakuje i niczego nie zdobywa. Ruch, który daje drugiemu obrońcy zadanie pierwszego.
+
+Najważniejszy z takich ruchów to okienko dla króla. Jeden pion przed królem przesunięty o jedno pole do przodu. Kosztuje cię tempo. Ale od tej chwili mat na ostatniej linii przestaje istnieć, a twoja wieża czy hetman, które dotąd pilnowały dachu, dostają wolność. Okienko zrobione w spokojnej chwili to najlepsza polisa ubezpieczeniowa w szachach.
+
+Piotr: A jeśli już jestem przeciążony?
+
+Ekspert: Wtedy szukasz ruchu, który zdejmie jedno zadanie. Wymień figurę, której broni twój przeciążony obrońca. Postaw drugiego obrońcę obok pierwszego. Albo usuń cel, czyli przesuń figurę, której bronisz, na pole, gdzie nikt jej nie atakuje. I zawsze, kiedy przeciwnik coś ci oddaje, pytaj nie tylko o to, gdzie stanie twoja figura po biciu. Pytaj też, czego przestanie pilnować.
+
+Moskwa, czyli hetman, którego nie można wziąć.
+
+Piotr: Obiecałeś historię o dachu.
+
+Ekspert: Moskwa, rok tysiąc dziewięćset czternasty, kilka miesięcy przed wybuchem wielkiej wojny. Młody Kubańczyk José Raúl Capablanca, przyszły mistrz świata, przyjeżdża do Rosji i rozgrywa pokazową partię z Ossipem Bernsteinem, jednym z najsilniejszych mistrzów tamtych lat. Bernstein był z zawodu prawnikiem i znał się na umowach. Tego dnia nie przeczytał jednej.
+
+Piotr: Jaka była pozycja?
+
+Ekspert: Na szachownicy zrobiło się już luźno. Główne role grają hetmany i wieże. Biały król stoi w rogu za swoimi pionami, bez okienka. Ostatniej linii białych pilnuje biały hetman. Czarna wieża stoi na tej samej linii pionowej co biały hetman i celuje w ostatnią linię białych. Dopóki hetman stoi na swoim miejscu, wieża nie może tam wjechać.
+
+Bernstein właśnie zbił wieżą czarną figurę i jego wieża stoi w środku szachownicy. Według komentatorów spodziewał się, że Capablanca da szacha hetmanem, zbierze jakiegoś piona i partia skończy się remisem.
+
+Piotr: A Capablanca?
+
+Ekspert: Capablanca stawia swojego hetmana na polu, na którym biały hetman może go po prostu zbić. Bez obrony. Na pierwszy rzut oka to prezent. Ale posłuchaj, co się dzieje. Czarny hetman z nowego pola atakuje białą wieżę. Biały hetman może go zbić, tylko że wtedy zejdzie z linii, której pilnował. Czarna wieża wjeżdża na ostatnią linię białych. Mat.
+
+Piotr: A jeśli biały hetman nie bije?
+
+Ekspert: To biała wieża ginie. Bernstein może ją cofnąć albo bronić, ale każdy taki ruch albo odciąga białego hetmana od ostatniej linii, albo pozwala czarnemu hetmanowi samemu wjechać na nią z szachem. Biały hetman ma dwa zadania. Bronić wieży i pilnować dachu. A Capablanca jednym ruchem zażądał, żeby wykonał oba naraz.
+
+Piotr: I co zrobił Bernstein?
+
+Ekspert: Poddał się. Hetman stał do wzięcia i nie można go było wziąć. Komentatorzy do dziś pokazują tę pozycję jako wzór odciągnięcia od obrony ostatniej linii. Jeden ruch, żadnego wariantu do liczenia, a obrona rozpada się jak domek z kart.
+
+Piotr: Bernstein musiał się wściec.
+
+Ekspert: Bernstein żył jeszcze prawie pięćdziesiąt lat, przeżył rewolucję, emigrację i dwie wojny. Grał w szachy do późnej starości. Myślę, że ta jedna partia nie była najgorszym, co go w życiu spotkało. Ale okienko dla króla robił chyba już zawsze.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: strażnik z dwoma zadaniami wykona tylko jedno. Ty wybierasz które.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: kto tu pilnuje i ile ma zadań?
+
+Drugie: czym mogę mu dać jeszcze jedno zadanie? Atak, wymiana, szach, ofiara.
+
+Trzecie: czy po jego odejściu mam gotowy cios, zanim zdąży wrócić?
+
+W skrócie.
+
+Ekspert: Podsumujmy. Odciągnięcie pyta: skąd? Nie obchodzi cię, dokąd pójdzie obrońca, tylko czego przestanie pilnować. Szukasz figur z dwoma zadaniami, bo to one są przeciążone. Odciągasz je atakiem, wymianą, szachem albo ofiarą, której nie mogą odmówić. Ostatnia linia bez okienka to najsłynniejszy cel. Ważna linia, ważne pole i bronione figury działają tak samo. Pion, który zbił, nigdy nie wraca na swoją linię. Figura wiążąca, którą odciągniesz, puszcza smycz. A bloker przed twoim wolnym pionem ma jedno zadanie, więc każde drugie go przeciąża. Broniąc się, nie dawaj jednej figurze dwóch zadań i zrób królowi okienko w spokojnej chwili. W następnym wykładzie strażnika w ogóle nie ruszysz. Postawisz mu przed nosem mur.
+
+Piotr: Czyli w skrócie: zanim zaatakuję to, czego on broni, sprawdzam, kto tego broni i czym jeszcze jest zajęty.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład piąty. Zasłona, czyli mur przed nosem strażnika.
+
+Strażnik, którego nie ruszasz.
+
+Piotr: Ekspercie, w zeszłym tygodniu odciągaliśmy strażników. Liczyliśmy im obowiązki, dawaliśmy dodatkową pracę i wyciągaliśmy ich z posterunku. Dziś zasłona. Obiecałeś, że strażnika w ogóle nie ruszymy.
+
+Ekspert: I dotrzymuję słowa. Strażnik zostaje dokładnie tam, gdzie stał. Nikt go nie atakuje, nikt mu nic nie oddaje. Po prostu stawiasz mu przed nosem mur. Strażnik dalej stoi na posterunku, dalej patrzy w swoją stronę i dalej jest przekonany, że wszystko pilnuje. Tylko że już nic nie widzi.
+
+Piotr: Jak ochroniarz, któremu ktoś zakleił kamerę.
+
+Ekspert: Bardzo dobrze. Ochroniarz siedzi przy monitorach, kawa, spokój, wszystkie ekrany świecą. A na jednym ekranie od pięciu minut widać tylko kawałek taśmy klejącej. Odciągnięcie to wywołanie ochroniarza z pokoju. Zasłona to zaklejenie kamery. Efekt ten sam, tylko ochroniarz nawet nie wstał z krzesła.
+
+Piotr: Na mojej liście są tylko dwa tematy. Zasłona figury broniącej innej figury i zasłona figury broniącej przed matem.
+
+Ekspert: Najkrótsza rodzina w cyklu i najrzadsza w praktyce. Ale to nie znaczy, że najmniej ważna. Zasłona to motyw, którego przeciwnik prawie nigdy się nie spodziewa, bo prawie nikt go nie szuka. A ciosy, których nikt nie szuka, wygrywają najwięcej partii.
+
+Tylko z daleka.
+
+Piotr: Czy każdego strażnika da się zasłonić?
+
+Ekspert: Nie. I to jest pierwsza rzecz, którą musisz sprawdzić. Pamiętasz pytanie z pierwszego wykładu? Czy obrońca broni z daleka? Mur stawia się między strażnikiem a tym, czego pilnuje. Jeśli między nimi nie ma żadnego pola, muru nie ma gdzie postawić.
+
+Piotr: Czyli kto się nadaje?
+
+Ekspert: Tylko figury dalekosiężne. Wieża, goniec i hetman. One bronią po liniach, a każda linia ma pola po drodze. Skoczek broni skokiem, a skoku nie da się zasłonić, bo skoczek przeskakuje wszystko. Pion broni pola tuż przed sobą, ukosem. Król broni pól tuż obok siebie. Między nimi a tym, czego pilnują, nie ma miejsca na żaden mur.
+
+Piotr: A hetman? On broni wszystkiego.
+
+Ekspert: Hetman broni wszystkiego, ale każdej rzeczy po jednej linii. Jeśli pilnuje ważnego pola, to robi to z konkretnego kierunku, wzdłuż jednej linii. Zasłoń tę jedną linię, a hetman może sobie dalej bronić całej reszty szachownicy. Tego jednego pola już nie.
+
+Piotr: Czyli zasłona zaczyna się od pytania: skąd on tego broni?
+
+Ekspert: Z jakiej odległości i po jakiej linii. Im dalej stoi strażnik, tym więcej pól na murze do wyboru. Wieża, która broni ostatniej linii z drugiego końca szachownicy, ma po drodze cały korytarz. Każde pole tego korytarza to potencjalne miejsce na twój mur.
+
+Jak postawić mur.
+
+Piotr: A czym stawiam mur?
+
+Ekspert: Każdą swoją figurą, która zdąży dojść na pole między strażnikiem a jego celem. Często pionem, bo pion to najtańszy mur na świecie. Ale najczęściej figurą, którą tam po prostu oddajesz.
+
+Piotr: Oddaję?
+
+Ekspert: Najczęściej tak. Bo tu jest haczyk, o którym wielu zapomina. Mur stoi na linii strażnika, więc strażnik prawie zawsze może go zbić. A zbijając, idzie wzdłuż własnej linii i dalej pilnuje swojego celu. Sama zasłona to więc za mało. Musi być tak, żeby to bicie kosztowało przeciwnika coś innego. I teraz posłuchaj uważnie, bo to jest serce całego tematu. Przeciwnik ma trzy możliwości i przy dobrej zasłonie każda jest zła.
+
+Pierwsza: zbija twój mur samym strażnikiem. To jest złe, jeśli twój mur jest broniony. Strażnik bije, ty odbijasz, strażnik znika z szachownicy, a twoja figura, która odbiła, znowu stoi na linii. Albo jeśli strażnik pilnował czegoś jeszcze, z innego kierunku. Zbijając, zmienia pole i tamten kierunek traci. Wtedy zasłona zamienia się w odciągnięcie.
+
+Druga: zbija twój mur inną figurą. Wtedy ta inna figura staje na linii strażnika i sama robi z siebie mur. Zasłona zostaje, tylko teraz zbudowana z jego materiału.
+
+Trzecia: w ogóle nie zbija. Wtedy twój mur stoi, strażnik jest ślepy, a ty bierzesz to, czego on pilnował.
+
+Piotr: Trzy drzwi i za każdymi to samo.
+
+Ekspert: Za każdymi ty. Dlatego dobra zasłona jest tak skuteczna. Przeciwnik może wybierać, ale nie ma z czego.
+
+Piotr: A co, jeśli mur da się zbić z szachem albo z jakimś innym zyskiem?
+
+Ekspert: Wtedy przeciwnik ma czwarte drzwi i za nimi zwykle stoi twoja porażka. Tak jak w każdym temacie, liczy się czas. Najlepszy mur stawia się z szachem albo z groźbą. Wtedy przeciwnik nie tylko musi rozwiązać problem zasłony, ale jeszcze zająć się twoją groźbą. Dwa problemy, jeden ruch. Znasz już tę arytmetykę.
+
+Piotr: I znowu: figura, którą oddaję, jest warta pola, na którym staje.
+
+Ekspert: W drugim wykładzie figura była warta pola, które zwalnia. Dziś jest warta pola, które zajmuje. Ta sama myśl, odwrócona. W uwolnieniu twoja figura przeszkadzała tobie. W zasłonie twoja figura przeszkadza jemu. I przeszkadza tym bardziej, im mniej jest warta. Pion na linii wieży jest najdroższą przeszkodą, jaką można kupić za grosze.
+
+Zasłona figury, która broni innej figury.
+
+Piotr: Zacznijmy od pierwszego tematu. Zasłona figury, która broni innej figury.
+
+Ekspert: To jest zasłona dla materiału. Jego figura stoi atakowana, ale jest broniona. Bronią jej z daleka: wieża z drugiego końca linii albo goniec z drugiego końca przekątnej. Ty atakujesz tę figurę, ale nie możesz jej wziąć, bo strażnik odbije. Więc zamiast atakować strażnika, przecinasz linię między nimi.
+
+Piotr: Przykład bez pól?
+
+Ekspert: Jego wieża stoi na jednym skrzydle, a jego goniec broni jej z daleka, po długiej przekątnej. Twój hetman atakuje wieżę. Jeśli ją weźmiesz, goniec weźmie twojego hetmana. Wtedy twój skoczek wskakuje na środek tej przekątnej. Może z szachem, może z jakąś groźbą. Goniec patrzy już tylko w grzbiet twojego skoczka. Wieża została bez obrony i twój hetman ją bierze.
+
+Piotr: A jeśli goniec zbije skoczka?
+
+Ekspert: Może, bo skoczek stoi na jego przekątnej. I po biciu dalej broniłby wieży. Dlatego skoczek nie może tam stać sam. Jeśli to pole broni twój pion, goniec bije skoczka i od razu ginie, a twój pion staje na przekątnej i znowu zasłania wieżę. Wymieniłeś skoczka na gońca, a wieża i tak wisi. Za każdym razem kończysz z zyskiem. Pod warunkiem, że wcześniej policzyłeś, czy pole twojego muru jest przez ciebie bronione.
+
+Piotr: Często tak się zdarza?
+
+Ekspert: Częściej, niż ludzie zauważają. Zasłona dla materiału bardzo często pojawia się jako drobny epizod w dłuższej kombinacji. Jeden ruch, który wygląda dziwnie, bo stawia figurę w środku niczego. A potem okazuje się, że ta figura przecięła jakąś ważną nitkę.
+
+Zasłona figury, która broni przed matem.
+
+Piotr: Drugi temat: zasłona figury, która broni przed matem.
+
+Ekspert: Tu stawka jest wyższa. Masz gotowego mata. Brakuje tylko jednego: na polu matowym albo na linii, po której wejdzie twoja figura, jest jego obrońca. Ale ten obrońca stoi daleko. Wieża z drugiego końca ostatniej linii. Goniec z drugiego końca przekątnej. Hetman z boku. Pilnuje pola matowego przez całą szachownicę.
+
+Piotr: I tam stawiam mur.
+
+Ekspert: Tam stawiasz mur. Pamiętasz ostatnią linię z zeszłego tygodnia? Król za trzema pionami, bez okienka. Ostatnią linię pilnuje jego wieża. W zeszłym tygodniu tę wieżę odciągaliśmy. Dziś możesz zrobić coś innego. Jeśli wieża pilnuje ostatniej linii z daleka, z drugiego końca, stawiasz swoją figurę na tej linii, między nią a polem, na które chcesz wjechać. Wieża dalej stoi na ostatniej linii. Ale widzi tylko twoją figurę.
+
+Piotr: A jeśli ją zbije?
+
+Ekspert: Może, bo mur stoi na jej linii. I po biciu dalej pilnowałaby ostatniej linii. Dlatego mur przed matem musi być broniony. Wieża bije, ty odbijasz, i ostatnia linia nie ma już obrońcy. Bardzo często figura, która odbiła, sama daje przy tym mata. A w najlepszych zasłonach przeciwnik w ogóle nie może zbić muru, bo bicie oznacza mata z innej strony.
+
+Piotr: Czyli jedna zasłona, dwie groźby.
+
+Ekspert: Najczęściej tak. Dobra zasłona przed matem stawia mur z groźbą. Jeśli przeciwnik zajmie się murem, dostaje mata od jednej figury. Jeśli zajmie się groźbą, dostaje mata od drugiej. Tu nie trzeba liczyć wariantów na dziesięć ruchów. Trzeba widzieć geometrię.
+
+Skrzyżowanie.
+
+Piotr: Zawsze mówisz o jednym strażniku. A jeśli strażników jest dwóch?
+
+Ekspert: Wtedy zaczyna się najpiękniejsza wersja tego tematu. Posłuchaj. Przeciwnik ma dwóch strażników dalekosiężnych, na przykład wieżę i gońca. Każdy pilnuje czegoś innego. Wieża broni po linii pionowej, goniec po przekątnej. Ich linie biegną w różnych kierunkach. Ale gdzieś na szachownicy te dwie linie się krzyżują. Jest jedno pole, przez które przechodzi i linia wieży, i przekątna gońca.
+
+Piotr: I tam stawiam figurę.
+
+Ekspert: Tam oddajesz figurę. I teraz zobacz, co się dzieje. Jeśli zbije ją wieża, wieża staje na skrzyżowaniu i zasłania przekątną gońcowi. Jeśli zbije ją goniec, goniec staje na skrzyżowaniu i zasłania linię wieży. Każde bicie zasłania drugiego strażnika. A jeśli nikt nie zbije, twoja figura zasłania obu naraz.
+
+Piotr: To brzmi jak sztuczka z zadania szachowego.
+
+Ekspert: Bo tak jest. Kompozytorzy zadań szachowych znają ten pomysł od dziewiętnastego wieku i nadali mu nazwisko. Nazywa się go tematem Nowotnego, od czeskiego kompozytora Antonína Nowotnego, który ułożył zadanie z tym motywem w tysiąc osiemset pięćdziesiątym czwartym roku. Na co dzień był prawnikiem w Brnie.
+
+Piotr: Kolejny prawnik w naszym cyklu.
+
+Ekspert: Prawnicy mają do tego naturalny talent. Całe życie szukają w umowie jednego zdania, które przekreśla dwa inne.
+
+Piotr: A jeśli dwóch strażników zasłania się nawzajem, bez mojej ofiary?
+
+Ekspert: To też ma nazwę u kompozytorów, od dziewiętnastowiecznego kompozytora Waltera Grimshawa. Dwie figury przeciwnika, których linie krzyżują się na jednym polu. Która pierwsza stanie na skrzyżowaniu, ta zasłoni drugą. W partii to się zdarza wtedy, kiedy przeciwnik musi bronić się przed dwiema groźbami i ma do wyboru dwie figury, które mogłyby zasłonić twój szach na tym samym polu. Którą wybierze, tę drugą sam unieruchomi.
+
+Piotr: Czyli w praktyce szukam miejsc, gdzie krzyżują się linie jego obrońców.
+
+Ekspert: Dokładnie. Oko przyzwyczajone do skrzyżowań widzi zasłonę. Oko, które patrzy tylko na figury, nie widzi nic.
+
+Logika, czyli dlaczego to działa.
+
+Piotr: Dlaczego zasłona działa?
+
+Ekspert: Bo obrona z daleka jest wygodna, ale krucha. Strażnik, który broni z drugiego końca szachownicy, wygląda na bardzo bezpiecznego. Nikt go nie atakuje, stoi daleko od walki, a mimo to wszystkiego pilnuje. Przeciwnik lubi takie obrony, bo nie wymagają żadnych ruchów. Ale cała ta obrona wisi na jednej linii. A linia ma po drodze pola, na które można coś postawić.
+
+Drugi powód jest psychologiczny. Szachiści myślą o obronie w kategoriach figur: kto czego broni. Prawie nikt nie myśli w kategoriach linii: którędy ta obrona przechodzi. Dlatego zasłona jest tak rzadko przewidywana. Obrońca widzi swoją wieżę, widzi pole, którego ona broni, i nie widzi korytarza między nimi.
+
+Piotr: Bo korytarz jest pusty.
+
+Ekspert: Pusty korytarz wygląda jak nic. A zasłona to sztuka zauważenia, że nic też ma swój adres.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej partii jest zasłona?
+
+Ekspert: Pierwszy sygnał: ważnej rzeczy przeciwnika broni figura dalekosiężna, która stoi daleko. Figura, pole matowe, ostatnia linia.
+
+Drugi: na linii między tym strażnikiem a jego celem jest pole, na które możesz postawić swoją figurę. Najlepiej z szachem albo z groźbą.
+
+Trzeci: dwie linie obrońców przeciwnika krzyżują się na jednym polu, a ty możesz to pole osiągnąć.
+
+Czwarty: masz cios, który nie działa tylko dlatego, że coś z daleka go pilnuje. Tym razem nie pytasz: kto tu pilnuje? Pytasz: którędy pilnuje?
+
+Piotr: A co wtedy robię?
+
+Ekspert: Rysujesz w głowie linię od strażnika do jego celu. Nie figury. Linię. I przechodzisz ją pole po polu. Na każdym polu pytasz: czy mogę tu coś postawić i co się stanie, jeśli przeciwnik to zbije?
+
+Kiedy to nie działa.
+
+Piotr: Kiedy zasłona zawodzi?
+
+Ekspert: Po pierwsze: strażnik ma drugą drogę. Zasłoniłeś mu jedną linię, ale ten sam cel pilnuje on też z innego kierunku. Albo pilnuje go ktoś drugi, kogo nie policzyłeś.
+
+Po drugie: mur da się zbić z zyskiem. Z szachem, z groźbą albo tak, że figura, która zbija, staje na lepszym polu, niż stała. Wtedy oddałeś figurę, a przeciwnik jeszcze na tym zarobił.
+
+Po trzecie: cel ucieka. Strażnik stoi zasłonięty, ale figura, której pilnował, po prostu odchodzi w bezpieczne miejsce. Zasłona daje ci jeden ruch przewagi. Jeśli nie masz od razu ciosu, ten ruch przepada.
+
+Po czwarte: twój mur zasłania też ciebie. Pamiętasz, co mówiliśmy w drugim wykładzie? Przeszkoda działa w obie strony. Figura postawiona na linii jego strażnika może też stanąć na linii twojej wieży albo gońca. Zasłaniasz jego obronę, a przy okazji swój atak.
+
+Piotr: Linia nie wie, czyja jest.
+
+Ekspert: I mur też nie wie, kogo zasłania.
+
+Strona broniącego.
+
+Piotr: A jak się przed tym bronić?
+
+Ekspert: Pierwsza zasada: nie powierzaj najważniejszych rzeczy jednemu strażnikowi, który stoi daleko. Ważne pole przy królu najlepiej broni figura, która stoi blisko. Skoczek przy królu, pion przed królem. Ich obrony nie da się zasłonić. Tylko odciągnąć, a przed odciągnięciem możesz się bronić tak, jak mówiliśmy tydzień temu.
+
+Druga zasada: jeśli bronisz z daleka, sprawdzaj korytarz. Przejdź w głowie linię od strażnika do celu i zapytaj, czy przeciwnik może na któreś z tych pól wejść. Zwłaszcza z szachem. Jeśli tak, to twoja obrona jest już tylko na słowo honoru.
+
+Trzecia zasada: unikaj skrzyżowań. Jeśli twoja wieża i twój goniec bronią różnych rzeczy, a ich linie krzyżują się na polu, do którego przeciwnik ma dostęp, masz w pozycji gotowy temat Nowotnego. Czasem wystarczy przesunąć jedną figurę o jedno pole, żeby skrzyżowanie zniknęło.
+
+Piotr: I znów: obrona to liczenie.
+
+Ekspert: Tym razem nie czasu i nie obowiązków. Pól na korytarzu.
+
+Liverpool, czyli szczęście Amosa Burna.
+
+Piotr: Opowiesz historię? Skoro to taki rzadki motyw w praktyce.
+
+Ekspert: Rzadki, ale nie nieistniejący. Liverpool, rok tysiąc dziewięćset dziesiąty. Partia towarzyska. Czarnymi gra Amos Burn, angielski mistrz, jeden z najsilniejszych graczy swojej epoki i słynny obrońca. Białymi gra Edmond Macdonald.
+
+Piotr: Kto wygrywa?
+
+Ekspert: Na pierwszy rzut oka białe. Pozycja Burna wygląda rozpaczliwie. Białe figury zebrały się wokół czarnego króla i atak wydaje się nie do odparcia. Ale białe mają w swojej obronie dwóch dalekosiężnych strażników.
+
+Pierwszy to biała wieża. Stoi daleko i po linii pionowej wiąże czarnego gońca z czarnym królem. Gdyby nie to związanie, czarny goniec mógłby zbić białego hetmana.
+
+Drugi to biały goniec. On z kolei z daleka, po przekątnej, pilnuje jednego pola. Pola, na które czarny skoczek chciałby skoczyć z szachem. Z tego pola skoczek atakowałby jednocześnie białego króla i białego hetmana.
+
+Piotr: Dwóch strażników, dwie linie.
+
+Ekspert: I linie te krzyżują się na jednym polu. Burn stawia na tym polu swojego hetmana. Hetmana, który może zostać zbity na kilka sposobów.
+
+Piotr: Skrzyżowanie.
+
+Ekspert: Skrzyżowanie. I teraz posłuchaj, co się dzieje. Jeśli hetmana zbije biała wieża, staje na skrzyżowaniu i zasłania przekątną białemu gońcowi. Pole dla czarnego skoczka zostaje bez opieki. Skoczek skacze z szachem, atakuje króla i hetmana, i wygrywa hetmana. Jeśli hetmana zbije biały goniec albo pion, staje na skrzyżowaniu i zasłania linię wieży. Związanie znika. Czarny goniec, nagle wolny, bije białego hetmana. Pozostałe próby białych też kończą się stratą materiału.
+
+Piotr: Książkowy temat Nowotnego.
+
+Ekspert: Książkowy, tyle że w prawdziwej partii, a takich jest naprawdę niewiele. Burn wygrał piętnaście ruchów później. A po partii powiedział ponoć coś, co bardzo lubię. Że ten jeden ruch hetmanem pokazuje, że w szachach jest element szczęścia.
+
+Piotr: Szczęścia? Przecież to geometria.
+
+Ekspert: Szczęście polegało na tym, że geometria w ogóle się pojawiła. W rozpaczliwej pozycji, akurat w tej chwili, akurat na tym polu. Ale żeby z tego szczęścia skorzystać, trzeba było szukać skrzyżowań. Burn szukał. Większość graczy na jego miejscu szukałaby sposobu, żeby się poddać z godnością.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: nie pytaj tylko, kto pilnuje. Pytaj, którędy.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: który jego obrońca broni z daleka i po jakiej linii?
+
+Drugie: na którym polu tej linii mogę postawić mur, najlepiej z szachem albo z groźbą?
+
+Trzecie: czy gdzieś krzyżują się linie dwóch jego obrońców?
+
+W skrócie.
+
+Ekspert: Podsumujmy. Zasłona to mur między strażnikiem a tym, czego pilnuje. Strażnika nie ruszasz, przecinasz mu linię. Działa tylko na figury dalekosiężne, bo skoczka, piona i króla nie da się zasłonić. Mur często oddajesz, a przeciwnik ma trzy złe wyjścia. Zbije strażnikiem i straci go albo jego drugie zadanie. Zbije inną figurą i sam zbuduje mur. Nie zbije i mur zostanie. Zasłaniasz obrońcę innej figury, żeby wygrać materiał, albo obrońcę pola matowego, żeby dać mata. Najpiękniejsza wersja to skrzyżowanie dwóch linii, temat Nowotnego, w którym każde bicie zasłania drugiego strażnika. Broniąc się, powierzaj ważne rzeczy bliskim obrońcom i sprawdzaj korytarze. W następnym wykładzie spojrzymy za plecy figur. Bo czasem najgroźniejsza figura na szachownicy to ta, która stoi z tyłu.
+
+Piotr: Czyli w skrócie: jeśli nie mogę ruszyć strażnika, sprawdzam, czy mogę mu zasłonić widok.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład szósty. Figura z tyłu, czyli otwarty atak, rentgen i młynek.
+
+Za plecami.
+
+Piotr: Ekspercie, w zeszłym tygodniu zapowiedziałeś, że spojrzymy za plecy figur. Brzmi jak donos.
+
+Ekspert: Bo trochę nim jest. Do tej pory patrzyliśmy na figury, które coś robią. Ta atakuje, tamta broni, ta przeszkadza. Dziś interesuje nas figura, która nic nie robi. Stoi z tyłu, za inną figurą, i czeka. Wygląda na bezrobotną. A tak naprawdę jest naładowanym pistoletem, który ktoś schował za plecami.
+
+Piotr: Na mojej liście są cztery tematy. Realizacja otwartego ataku, wykorzystanie otwartego ataku w natarciu na króla, rentgen i młynek.
+
+Ekspert: Cztery tematy i jedno pytanie: co stoi za moimi figurami, a co za jego? W pierwszym wykładzie nazwałem tę rodzinę szóstym pomysłem. Siła nie siedzi tu w figurze, która się rusza. Siedzi w tej, która stoi za nią.
+
+Piotr: Mówiliśmy już o tym w drugim wykładzie.
+
+Ekspert: Mówiliśmy. Wtedy obiecałem, że wrócimy, bo to osobna rodzina. W uwolnieniu pytanie brzmiało: kto mi przeszkadza? Twoja figura stała na drodze i trzeba ją było usunąć. Dziś nie traktujemy jej jak przeszkody. Traktujemy ją jak spust. Dwie figury na jednej linii, jedna z przodu, druga z tyłu, to bateria. A figura z przodu to palec na spuście.
+
+Otwarty atak.
+
+Piotr: Co to właściwie jest otwarty atak?
+
+Ekspert: Masz figurę dalekosiężną: wieżę, gońca albo hetmana. Patrzy wzdłuż linii na coś cennego przeciwnika. Ale między nimi stoi twoja figura. Kiedy ta figura z przodu odejdzie, figura z tyłu nagle atakuje. Przeciwnik widzi to zawsze o jeden ruch za późno, bo do tej pory atak był zasłonięty.
+
+Piotr: I to wszystko?
+
+Ekspert: Nie, to dopiero połowa. Najważniejsze jest to, co robi figura z przodu. Ona nie musi tylko zejść z drogi. Ona ma ruch zupełnie za darmo. Może iść dokądkolwiek. Może zaatakować coś drugiego. Może coś zbić. Może nawet stanąć tam, gdzie da się ją zbić, bo przeciwnik nie ma czasu jej brać. Musi zająć się atakiem z tyłu.
+
+Piotr: Dwie groźby jednym ruchem.
+
+Ekspert: Arytmetyka, którą znasz od drugiego wykładu. Tylko że tu jest w czystej postaci. Figura z tyłu grozi jednym. Figura z przodu grozi drugim. Przeciwnik odpowiada jednym ruchem. Prędzej czy później coś spada.
+
+Piotr: Która figura najlepiej nadaje się na przód baterii?
+
+Ekspert: Skoczek. Bo skacze, więc ma najwięcej możliwości, a jego ataki najtrudniej przewidzieć. Skoczek z przodu baterii to jak strzelec, który odskakując od okna, jeszcze rzuca granat. Dobry jest też goniec przed wieżą i wieża przed gońcem, bo poruszają się w innych kierunkach niż figura za nimi. Pion też potrafi. Idzie do przodu albo bije i odsłania linię. A czasem nawet król.
+
+Piotr: Król?
+
+Ekspert: Król, który schodzi z linii i odsłania własną wieżę. Pamiętasz koniec partii Laskera z Thomasem z trzeciego wykładu? Ostatni ruch białych to był ruch królem, który odsłonił wieżę. Otwarty atak wykonany przez króla. Mat.
+
+Realizacja otwartego ataku.
+
+Piotr: Pierwszy temat: realizacja otwartego ataku. Co tu się realizuje?
+
+Ekspert: Zysk. Najczęściej materiał. Typowa scenka: twój goniec patrzy po przekątnej na jego hetmana, ale przed gońcem stoi twój skoczek. Skoczek odskakuje i atakuje jego wieżę. Teraz hetman jest atakowany przez gońca, a wieża przez skoczka. Hetman ucieka, ty bierzesz wieżę.
+
+Piotr: A jeśli hetman ucieknie tak, żeby bronić wieży?
+
+Ekspert: To jest właściwa obawa. Dlatego dobry otwarty atak sprawdza się do końca. Czy hetman może uciec z szachem? Czy może uciec i jednocześnie bronić drugiej figury? Czy może zbić twojego gońca? Jeśli nie, zysk jest pewny. Ale najlepsza wersja otwartego ataku jest wtedy, kiedy figura z przodu nie tylko atakuje, tylko coś od razu bierze.
+
+Piotr: Bierze i nikt nie może jej odbić?
+
+Ekspert: Może, ale nie ma czasu. Skoczek bije figurę bronioną przez przeciwnika. Normalnie to byłaby wymiana. Ale w tym samym ruchu odsłania atak na hetmana. Przeciwnik musi ratować hetmana. Kiedy już go uratuje, twój skoczek wycofuje się albo bierze coś jeszcze. Materiał zostaje u ciebie.
+
+Piotr: Czyli otwarty atak kupuje czas.
+
+Ekspert: Otwarty atak kupuje jeden ruch, w którym przeciwnik nie może nic zrobić z twoją figurą z przodu. I ten jeden ruch jest wart dokładnie tyle, ile ta figura zdoła w nim zabrać.
+
+W natarciu na króla.
+
+Piotr: Drugi temat: otwarty atak w natarciu na króla.
+
+Ekspert: Tu figura z tyłu nie atakuje hetmana, tylko daje szacha. Szach z odsłony. I to jest najgroźniejsza broń w szachach. Bo na zwykły atak można odpowiedzieć różnie. Na szacha przeciwnik musi odpowiedzieć. Nie ma wyboru. A figura z przodu w tym czasie robi, co chce. Może zabrać hetmana, który stał zupełnie bezpiecznie. Może zabrać cokolwiek.
+
+Piotr: A podwójny szach?
+
+Ekspert: To jest szach z odsłony, przy którym figura z przodu też daje szacha. Wtedy król jest atakowany przez dwie figury naraz. Nie da się zasłonić dwóch linii jednym ruchem. Nie da się zbić dwóch figur jednym ruchem. Jedyna obrona to ucieczka króla. Jeśli król nie ma dokąd uciec, to mat, nawet jeśli obie szachujące figury stoją bez obrony.
+
+Piotr: Widzieliśmy to dwa razy.
+
+Ekspert: Dwa razy. U Rétiego goniec zszedł z linii wieży z szachem i był podwójny szach. U Laskera skoczek zbił gońca z szachem i odsłonił białego gońca. Też podwójny szach. W obu partiach od tej chwili czarny król nie miał już nic do powiedzenia. Mógł tylko uciekać, a każda ucieczka prowadziła w złe miejsce.
+
+Piotr: Kiedy szukać szacha z odsłony?
+
+Ekspert: Kiedy między twoją figurą dalekosiężną a jego królem stoi tylko jedna figura i ta figura jest twoja. To jest bateria wycelowana w króla. Przeciwnik często jej nie widzi, bo przecież między królem a twoją wieżą coś stoi. A ty masz w ręku najgroźniejszy ruch na szachownicy. Zanim go wykonasz, zadaj sobie tylko jedno pytanie: dokąd najlepiej pójść figurą z przodu? Bo to jest ruch, który dostajesz za darmo.
+
+Rentgen.
+
+Piotr: Trzeci temat: rentgen. Ładna nazwa.
+
+Ekspert: I bardzo trafna. Rentgen to działanie figury przez inną figurę, jakby ta była przezroczysta. Normalnie figura dalekosiężna widzi tylko do pierwszej przeszkody. Ale w szachach przeszkody znikają. Bije się je, wymienia, przesuwa. I kiedy przeszkoda znika, okazuje się, że figura z tyłu przez cały czas patrzyła dalej.
+
+Piotr: Daj przykład.
+
+Ekspert: Pierwsza wersja to atak przez figurę. Twoja wieża patrzy po linii na jego hetmana, a za hetmanem stoi jego wieża. Atakujesz hetmana. Hetman musi odejść, bo jest cenniejszy od twojej wieży. A kiedy odejdzie, twoja wieża bierze to, co stało za nim. W trzecim wykładzie zapraszaliśmy jego figury, żeby ustawiły się w takiej kolejce. Dziś zakładamy, że już w niej stoją, i tylko patrzymy przez pierwszą.
+
+Piotr: A druga wersja?
+
+Ekspert: Obrona przez figurę. I to jest bardziej podstępne. Wyobraź sobie otwartą linię. Na jej końcu, na twojej ostatniej linii, pole, na które przeciwnik chce wjechać wieżą. Ty masz tam jedną wieżę, ale za nią, na tej samej linii, stoi twój hetman. Przeciwnik liczy: moja wieża i twoja wieża, jedna na jedną. Wymienię je i wjadę drugą figurą. Ale zapomina, że po wymianie twój hetman, który stał z tyłu, nagle widzi całą linię. Przeciwnik liczył jedną twoją figurę. Ty miałeś dwie.
+
+Piotr: Czyli przy liczeniu, kto wygra walkę o pole, muszę liczyć też figury z tyłu.
+
+Ekspert: Zawsze. Walkę o pole wygrywa ten, kto ma ostatnie bicie. A figury z tyłu wchodzą do bitwy dopiero po tych z przodu. Dlatego gracze ich nie liczą. A one czekają cierpliwie jak rezerwowi na ławce i wchodzą, kiedy pierwszy skład już się wybił.
+
+Piotr: A rentgen przez figurę przeciwnika?
+
+Ekspert: Też istnieje. Twoja wieża stoi za jego wieżą i patrzy przez nią na pole za nią. Dopóki jego wieża tam stoi, twoja nic nie widzi. Ale kiedy jego wieża ruszy się albo coś zbije, twoja wieża nagle broni albo atakuje pole za nią. Bardzo często przeciwnik ma pozornie bezpieczny ruch swoją wieżą, który okazuje się błędem właśnie dlatego, że odsłania twój rentgen.
+
+Młynek.
+
+Piotr: I ostatni temat: młynek. Tego najbardziej jestem ciekaw.
+
+Ekspert: Słusznie. Młynek to najpiękniejsza maszyna, jaką można zbudować na szachownicy. Bierzesz szach z odsłony i powtarzasz go wiele razy. Ta sama bateria, ta sama figura z przodu, która chodzi tam i z powrotem jak skrzydło wiatraka. Za każdym obrotem coś zbiera.
+
+Piotr: Jak to działa?
+
+Ekspert: Najczęściej wygląda to tak. Król przeciwnika stoi w rogu. Twój goniec celuje w niego po przekątnej. Między gońcem a królem stoi twoja wieża, tuż obok króla. Wieża zjeżdża w bok i coś bije. Szach z odsłony od gońca. Król musi zrobić krok w bok, bo inne pola są zajęte albo pilnowane. Wtedy wieża wraca na swoje pole obok króla i sama daje szacha. Król wraca do rogu, bo nie ma innego wyjścia. I wieża znowu zjeżdża w bok, zabiera następną figurę, i znowu szach z odsłony.
+
+Piotr: I tak w kółko.
+
+Ekspert: Tak długo, jak jest co zabierać. Król chodzi tam i z powrotem między dwoma polami jak wahadło. Wieża chodzi tam i z powrotem jak skrzydło wiatraka. A przeciwnik patrzy, jak jego armia znika figura po figurze, i nie może zrobić żadnego ruchu poza ruchem królem.
+
+Piotr: Czemu przeciwnik nie może zbić wieży, kiedy wraca obok króla?
+
+Ekspert: Bo wieża wraca na pole bronione przez gońca. Goniec stoi za nią na tej samej przekątnej i jej pilnuje. Król nie może jej zbić. A wszystkie inne figury przeciwnika są zbyt daleko albo właśnie po kolei znikają.
+
+Piotr: Czyli młynek potrzebuje trzech rzeczy.
+
+Ekspert: Trzech. Baterii wycelowanej w króla. Króla, który ma tylko dwa pola do chodzenia. I celów na drodze wieży, które można po kolei zbierać. Jeśli brakuje choć jednej z nich, młynek się zacina.
+
+Logika, czyli dlaczego to działa.
+
+Piotr: Dlaczego figura z tyłu jest taka groźna?
+
+Ekspert: Z trzech powodów. Pierwszy: jest niewidoczna. Przeciwnik ocenia zagrożenia, patrząc na linie, które są otwarte. Linia zasłonięta twoją figurą wygląda na zamkniętą. Dopóki nie przestanie.
+
+Drugi: jeden ruch, dwie figury w akcji. Ta z tyłu i ta z przodu. Przeciwnik ma jeden ruch, a problemy dwa.
+
+Trzeci: wolny ruch figury z przodu. W zwykłej partii każdy twój ruch musi być bezpieczny. Przy otwartym ataku figura z przodu może stanąć tam, gdzie normalnie by zginęła, bo przeciwnik nie ma czasu jej zbić. To tak, jakbyś raz w partii mógł zrobić ruch, którego nikt nie może ukarać.
+
+Piotr: A młynek?
+
+Ekspert: Młynek to ten wolny ruch powtórzony wiele razy. Dlatego jest tak niszczycielski. Przeciwnik nie traci jednej figury, tylko wszystko, co stoi na drodze skrzydła wiatraka.
+
+Sygnały.
+
+Piotr: Po czym poznam, że w mojej partii jest ten temat?
+
+Ekspert: Pierwszy sygnał: dwie twoje figury stoją jedna za drugą na linii, która prowadzi do czegoś cennego przeciwnika. Do króla, do hetmana, do niebronionej wieży.
+
+Drugi: twoja figura z przodu ma ruch, który sam coś atakuje albo coś bije.
+
+Trzeci: dwie figury przeciwnika stoją jedna za drugą na linii twojej wieży, gońca albo hetmana.
+
+Czwarty: walczysz o pole, a za figurami, które biorą udział w walce, stoją jeszcze inne. Twoje albo jego.
+
+Piąty: król przeciwnika ma bardzo mało pól, a twoja bateria celuje w niego z bliska. To może być początek młynka.
+
+Piotr: Co robię, kiedy widzę sygnał?
+
+Ekspert: Zadajesz pytanie przewodnie. Co stoi za moimi figurami, a co za jego? A potem drugie: dokąd mogę pójść figurą z przodu, skoro dostaję ten ruch za darmo?
+
+Kiedy to nie działa.
+
+Piotr: A kiedy to zawodzi?
+
+Ekspert: Po pierwsze: zaatakowana figura ucieka z tempem. Odsłaniasz atak na hetmana, a hetman ucieka z szachem albo zbija coś twojego. Twoja figura z przodu, która stała na odsłoniętym polu, ginie.
+
+Po drugie: zwykły szach z odsłony można zasłonić. Jeśli przeciwnik postawi figurę między twoją figurą z tyłu a swoim królem, i to tak, że jednocześnie broni się przed figurą z przodu, otwarty atak zostaje bez zysku. Tylko podwójnego szacha nie da się zasłonić.
+
+Po trzecie: przy rentgenie przeliczyłeś bitwę o pole. Myślałeś, że masz ostatnie bicie, a przeciwnik też miał kogoś z tyłu.
+
+Po czwarte: młynek się zacina. Król znajduje trzecie pole. Albo przeciwnik zasłania przekątną. Albo cele na drodze wieży się kończą, zanim zdążyłeś zebrać wystarczająco dużo.
+
+Piotr: Czyli przed młynkiem liczę, ile zbiorę.
+
+Ekspert: Liczysz, ile zbierzesz, i sprawdzasz, czy król na pewno ma tylko dwa pola. Wiatrak z dziurą w skrzydle tylko macha.
+
+Strona broniącego.
+
+Piotr: Jak się przed tym bronić?
+
+Ekspert: Pierwsza zasada: patrz na linie przeciwnika, nie tylko na jego figury. Jeśli między jego figurą dalekosiężną a twoim królem albo hetmanem stoi tylko jedna jego figura, masz przed sobą naładowaną broń. Zabierz z tej linii to, co cenne. Przesuń króla albo hetmana, zanim przeciwnik pociągnie za spust.
+
+Druga zasada: rozbrój baterię. Zaatakuj figurę z tyłu albo zwiąż figurę z przodu. Związana figura nie może się ruszyć, więc nie odsłoni żadnej linii.
+
+Trzecia: nie ustawiaj własnych figur w kolejce na linii przeciwnika. Hetman przed wieżą, król za hetmanem, na linii, którą widzi jego goniec. To zaproszenie do rentgenu.
+
+Czwarta: kiedy liczysz walkę o pole, licz także figury z tyłu, jego i swoje.
+
+Piotr: A przed młynkiem?
+
+Ekspert: Młynka nie da się zatrzymać w połowie. Trzeba go zatrzymać, zanim zacznie się kręcić. Dlatego największy błąd to zostawić króla w rogu, z dwoma polami do chodzenia, na przekątnej jego gońca. Kiedy widzisz gońca wycelowanego w swój róg, a przed nim wieżę, uciekaj albo zamykaj przekątną. Póki jeszcze możesz.
+
+Moskwa, czyli wiatrak Carlosa Torre.
+
+Piotr: Opowiedz o najsłynniejszym młynku.
+
+Ekspert: Moskwa, rok tysiąc dziewięćset dwudziesty piąty. Wielki międzynarodowy turniej. Białymi gra Carlos Torre, dwudziestoletni Meksykanin, jeden z najbardziej obiecujących młodych mistrzów swojego pokolenia. Czarnymi Emanuel Lasker, były mistrz świata, który trzymał ten tytuł przez dwadzieścia siedem lat. W tym samym turnieju Lasker zajmie drugie miejsce, przed panującym mistrzem świata Capablanką.
+
+Piotr: Czyli Torre nie był faworytem.
+
+Ekspert: Zdecydowanie nie. Ale w środku partii robi ruch, który wygląda jak pomyłka. Przesuwa gońca i zostawia własnego hetmana pod biciem. Lasker zbija hetmana.
+
+Piotr: Lasker się nie pomylił?
+
+Ekspert: Zbicie hetmana wyglądało na oczywiste. A teraz posłuchaj, co Torre przygotował. Czarny król stoi tuż obok rogu. Biały goniec, ten, który się przed chwilą ruszył, celuje po przekątnej w sam róg. Na tej przekątnej, tuż przed rogiem, stoi czarny pion. Torre bije go wieżą, z szachem. Wieża stoi teraz obok czarnego króla, na przekątnej gońca, i goniec jej broni. Król musi uciec do rogu.
+
+I zaczyna się młynek. Wieża zjeżdża w bok po przedostatniej linii czarnych i bije piona. Szach z odsłony od gońca. Król wychodzi z rogu. Wieża wraca na swoje pole, szach. Król wraca do rogu. Wieża znowu jedzie w bok, tym razem przez całą szachownicę, i bije piona na drugim skrzydle. Szach z odsłony. Król wychodzi z rogu. Wieża wraca, szach, król do rogu.
+
+Piotr: Wahadło.
+
+Ekspert: Wahadło i wiatrak. I teraz finał. Wieża schodzi z przekątnej w dół, po linii pionowej, znowu z szachem z odsłony. Ale tym razem staje obok czarnego hetmana, tego, który przed chwilą zbił białego. Król ucieka, a wieża bierze hetmana.
+
+Piotr: Czyli Torre odzyskał hetmana.
+
+Ekspert: Odzyskał hetmana, a po drodze zebrał trzy piony. Lasker próbował jeszcze grać, ale z takim brakiem materiału przeciwko mistrzowi nie było już czego ratować. Poddał się.
+
+Piotr: Co się potem stało z Torre?
+
+Ekspert: Niestety niewiele. Niedługo później choroba zakończyła jego karierę szachową, kiedy ta dopiero się zaczynała. Ale jego nazwisko zostało w szachach na dwa sposoby. Jako nazwa debiutu, który do dziś się gra, atak Torrego. I jako ta jedna partia, którą każdy szachista na świecie zna pod nazwą młynek Torrego. Niewielu mistrzów zostawiło po sobie tak trwały ślad w tak krótkim czasie.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na dziś: najgroźniejsza figura to ta, której przeciwnik nie liczy, bo stoi z tyłu.
+
+Trzy pytania, które zabierasz na szachownicę.
+
+Pierwsze: co stoi za moimi figurami, a co za jego?
+
+Drugie: jeśli moja figura z przodu odejdzie, co zaatakuje figura z tyłu, i co w tym samym ruchu może zrobić figura z przodu?
+
+Trzecie: czy król przeciwnika ma tylko dwa pola, a moja bateria celuje w niego z bliska?
+
+W skrócie.
+
+Ekspert: Podsumujmy. Bateria to dwie figury na jednej linii, figura z tyłu to pistolet, a figura z przodu to spust. Otwarty atak daje dwie groźby jednym ruchem, a figura z przodu ma ruch za darmo. W natarciu na króla szach z odsłony zmusza przeciwnika do odpowiedzi, a podwójny szach pozwala mu tylko uciekać. Rentgen to patrzenie przez figury: atak przez cenniejszą figurę i obrona, która pojawia się dopiero po wymianie. Przy walce o pole licz także rezerwowych z ławki. Młynek to szach z odsłony powtarzany tak długo, jak jest co zbierać, a potrzebuje baterii, króla z dwoma polami i celów na drodze. Broniąc się, patrz na linie, nie na figury, i rozbrajaj baterie, zanim wystrzelą. W następnym, ostatnim wykładzie złożymy wszystkie sześć pomysłów w jedną całość. Bo prawdziwa kombinacja rzadko jest jednym tematem.
+
+Piotr: Czyli w skrócie: zanim ocenię linię jako zamkniętą, sprawdzam, kto stoi za figurą, która ją zamyka.
+
+Ekspert: Masz rację, Piotr.
+
+
+Wykład siódmy. Kombinacja, czyli wszystko naraz.
+
+Sześć słów, jedno zdanie.
+
+Piotr: Ekspercie, to już ostatni wykład. Przez sześć tygodni rozbieraliśmy taktykę na części. Linie, uwolnienie, zaciągnięcie, odciągnięcie, zasłona, figura z tyłu. Mam wrażenie, że rozumiem każdą część osobno. Ale przy szachownicy nikt mi nie mówi, która to część.
+
+Ekspert: I nikt nie powie. Na liście z twojego kursu każdy dział ma swoją nazwę. W prawdziwej partii pozycja nie ma podpisu. A najlepsze kombinacje składają się z dwóch, trzech, czasem czterech tematów naraz, jeden po drugim.
+
+Piotr: To jak mam je znajdować?
+
+Ekspert: Tak, jak układa się zdania. Sześć pomysłów to sześć słów. Otwórz, uwolnij, zaciągnij, odciągnij, zasłoń, odsłoń. Kombinacja to zdanie złożone z tych słów. A gramatyka tego zdania jest zawsze ta sama: każdy ruch coś wymusza. Szach, bicie, groźba.
+
+Piotr: Sześć słów to niewiele.
+
+Ekspert: Dlatego jest nadzieja. Z sześciu słów da się ułożyć bardzo dużo zdań, ale każde z nich zrozumiesz, jeśli znasz słowa. Dziś nie poznasz nic nowego. Dziś nauczysz się mówić.
+
+Co już słyszałeś.
+
+Piotr: Zacznijmy od czegoś, co znam.
+
+Ekspert: Dobrze. Przypomnij sobie partie, które opowiadałem. Każda z nich była kombinacją kilku tematów, tylko przypisałem ją do jednego wykładu.
+
+Réti przeciw Tartakowerowi. Hetman oddaje się tuż obok czarnego króla. To zaciągnięcie. Król wchodzi na linię wieży. Goniec schodzi z tej linii z szachem. To uwolnienie i otwarty atak. Podwójny szach. Mat. Trzy tematy w trzech ruchach.
+
+Lasker przeciw Thomasowi. Ofiara hetmana wyciąga króla z rogu. To zaciągnięcie. Skoczek bije z szachem i odsłania gońca. Uwolnienie przekątnej i podwójny szach. Potem polowanie, szach za szachem. A na koniec ruch królem, który odsłania wieżę. Otwarty atak. Cztery tematy, jedna opowieść.
+
+Piotr: A Capablanca?
+
+Ekspert: Odciągnięcie i ostatnia linia. Hetman, którego nie można wziąć, bo biały hetman pilnuje dachu. Burn: zasłona na skrzyżowaniu, a za nią związanie, które znika, i widełki skoczkiem, które czekały. Torre: goniec ustawia baterię, wieża bije piona z szachem, a potem młynek, który zbiera wszystko, co stoi na drodze.
+
+Piotr: Czyli żadna z tych partii nie była o jednym temacie.
+
+Ekspert: Żadna. I tu jest pierwsza lekcja dzisiejszego wykładu. Tematy nie są szufladami. Są ogniwami łańcucha. Jeden temat tworzy sytuację, w której działa następny.
+
+Od wady do ciosu.
+
+Piotr: Jak to zrobić w praktyce? Siedzę przy szachownicy i co?
+
+Ekspert: Zaczynasz od tego, od czego zaczęliśmy w pierwszym wykładzie. Kombinacje nie spadają z nieba. Rodzą się z wad pozycji. Pamiętasz cztery najczęstsze?
+
+Piotr: Król bez osłony, figura bez obrony, obrońca z dwoma zadaniami i figury ustawione na jednej linii.
+
+Ekspert: Brawo. Do tego dodajmy piątą, którą poznałeś w drugim wykładzie: twoje własne figury, które sobie przeszkadzają. To jest pierwszy krok. Skanujesz pozycję i szukasz wad. Nie liczysz wariantów. Tylko patrzysz.
+
+Piotr: A drugi krok?
+
+Ekspert: Drugi krok to obraz końcowy. Pytasz: gdyby wszystko poszło po mojej myśli, jaki byłby cios? Mat na ostatniej linii. Widełki skoczkiem na króla i hetmana. Związanie, które wygrywa figurę. Szukasz prostego finału. Pamiętaj, finał prawie zawsze jest prosty. Trudne jest dojście do niego.
+
+Piotr: I trzeci?
+
+Ekspert: Trzeci krok to pytanie, czego brakuje. Prawie zawsze czegoś brakuje. Gdyby niczego nie brakowało, cios byłby po prostu dostępny i nie byłoby żadnej kombinacji, tylko zwykły ruch. A w zależności od tego, czego brakuje, wiesz, którego słowa użyć.
+
+Czego brakuje.
+
+Piotr: Wytłumacz to.
+
+Ekspert: Posłuchaj uważnie, bo to jest najważniejsza część całego cyklu. Każdy z sześciu pomysłów odpowiada na jeden brak.
+
+Jeśli brakuje drogi, bo linię zamykają piony, potrzebujesz otwarcia linii. Pytanie z pierwszego wykładu: ile zapłacę, żeby ją otworzyć?
+
+Jeśli drogę zamyka twoja własna figura, potrzebujesz uwolnienia. Pytanie z drugiego wykładu: czy ta figura może zejść z drogi z tempem?
+
+Jeśli jego figura stoi o jedno pole od miejsca, w którym twój cios by działał, potrzebujesz zaciągnięcia. Pytanie z trzeciego wykładu: czym ją tam zaproszę, tak żeby nie mogła odmówić?
+
+Jeśli cios blokuje jego obrońca, masz dwie drogi. Albo go odciągasz. Pytanie z czwartego wykładu: ile ma zadań? Albo zasłaniasz mu widok. Pytanie z piątego wykładu: którędy on pilnuje?
+
+A jeśli brakuje ci jednego ruchu, bo przeciwnik zdąży się obronić, szukasz figury z tyłu. Otwarty atak daje ci dwa ruchy w jednym. Pytanie z szóstego wykładu: co stoi za moimi figurami?
+
+Piotr: Czyli najpierw szukam braku, a potem dobieram do niego słowo.
+
+Ekspert: Najpierw brak, potem słowo. Dokładnie w tej kolejności. Gracze, którzy robią to odwrotnie, przeglądają w głowie listę trzydziestu tematów i sprawdzają po kolei, czy któryś pasuje. To jest jak szukanie klucza, próbując wszystkich kluczy z pęku. Lepiej najpierw obejrzeć zamek.
+
+Kolejność.
+
+Piotr: A jeśli brakuje dwóch rzeczy naraz?
+
+Ekspert: Wtedy budujesz łańcuch. I tu pojawia się sprawa kolejności. Te same ruchy w złej kolejności dają nic. W dobrej dają mata.
+
+Piotr: Jak ustalić dobrą kolejność?
+
+Ekspert: Zasada jest prosta. Najpierw ruch najbardziej wymuszający. Szach przed biciem, bicie przed groźbą. Bo im bardziej ruch wymusza, tym mniej możliwości ma przeciwnik. A im mniej ma możliwości, tym łatwiej ci przewidzieć, co się stanie dalej.
+
+Drugie pytanie przy kolejności: który ruch tworzy warunki dla następnego? W partii Rétiego zaciągnięcie musiało być pierwsze. Goniec nie mógł zejść z linii z podwójnym szachem, zanim król na tę linię nie wszedł. Gdyby Réti zrobił to odwrotnie, goniec dałby zwykłego szacha i nic by z tego nie było.
+
+Piotr: Czyli najpierw ustawiam figury przeciwnika, potem uderzam.
+
+Ekspert: Bardzo często tak. Zaciągnięcie i odciągnięcie przygotowują. Otwarty atak, widełki, związanie wykańczają. Najpierw scena, potem strzał.
+
+Myślenie na głos.
+
+Piotr: Pokaż mi, jak to wygląda w głowie. Krok po kroku.
+
+Ekspert: Dobrze. Wyobraź sobie zwykłą pozycję ze środka partii. Nie ustawiaj jej, tylko słuchaj, co myślę.
+
+Krok pierwszy, wady. Jego król zroszował krótko, ale nie zrobił okienka. To pierwsza wada. Jego hetman broni jednocześnie wieży i ostatniej linii. To druga wada, obrońca z dwoma zadaniami. Mój goniec stoi za moim skoczkiem i patrzy w stronę jego króla. To nie wada przeciwnika, tylko moja bateria.
+
+Krok drugi, obraz. Gdyby jego hetman nie pilnował ostatniej linii, moja wieża wjechałaby tam z matem. To jest mój finał. Prosty.
+
+Krok trzeci, czego brakuje. Brakuje tego, żeby hetman zszedł z posterunku. Słowo: odciągnięcie. Ale hetman ma dwa zadania, więc wystarczy, że zaatakuję drugie. Atakuję jego wieżę. Hetman nie może jednocześnie bronić wieży i dachu.
+
+Ale czekaj. Czy przeciwnik ma ruch pośredni? Może zamiast bronić wieży da szacha? Sprawdzam. Nie ma szacha. Czy może zrobić okienko? Może, ale wtedy tracę tylko tempo, a wieża i tak wisi. Czy mogę zaatakować wieżę z szachem? Tu przypominam sobie o baterii. Mój skoczek odskakuje, atakuje wieżę, a goniec z tyłu daje szacha. Teraz przeciwnik nie ma nawet czasu na okienko. Musi odpowiedzieć na szacha, a potem mój skoczek bierze wieżę. Jeśli hetman go odbije, zejdzie z ostatniej linii i moja wieża daje mata. Jeśli nie odbije, jestem wieżę do przodu.
+
+Piotr: Czyli najpierw odciągnięcie, a potem się okazało, że lepiej je zrobić otwartym atakiem.
+
+Ekspert: Właśnie tak wygląda łańcuch w praktyce. Zaczynasz od jednego słowa, a sprawdzanie podsuwa ci drugie. Wada, obraz, brak, słowo, sprawdzenie. I jeszcze raz sprawdzenie, bo to ono zamienia dobry pomysł w wygraną.
+
+Ofiara prawdziwa i pozorna.
+
+Piotr: W prawie każdej kombinacji coś oddaję. Skąd mam wiedzieć, czy nie przesadzam?
+
+Ekspert: Austriacki mistrz Rudolf Spielmann, który całe życie kochał ofiary, napisał o nich książkę. Podzielił ofiary na dwa rodzaje. Pozorne i prawdziwe.
+
+Ofiara pozorna to taka, w której wiesz, jak odzyskasz materiał. Oddajesz hetmana, a trzy ruchy później dajesz mata albo bierzesz hetmana z powrotem i coś jeszcze. Wszystkie kombinacje z naszego cyklu to ofiary pozorne. Liczysz je do końca i wiesz, co dostaniesz.
+
+Ofiara prawdziwa to taka, w której końca nie widać. Oddajesz materiał za inicjatywę, za otwarte linie, za króla przeciwnika w centrum. Ufasz, że to wystarczy, ale nie możesz tego policzyć.
+
+Piotr: Która jest lepsza?
+
+Ekspert: Pozorna jest bezpieczniejsza, bo ją liczysz. Prawdziwa jest odważniejsza, bo w nią wierzysz. Na twoim poziomie zaczynaj od pozornych. Zanim coś oddasz, zadaj sobie pytanie: czy widzę, jak to odzyskam? Jeśli tak, licz dalej. Jeśli nie, zapytaj, czy naprawdę wierzysz w to, co kupujesz. Spielmannowi przypisuje się też inne zdanie, bardzo pocieszające. Że widzi kombinacje tak samo dobrze jak najlepsi, tylko nie potrafi doprowadzić do pozycji, w których one się pojawiają.
+
+Piotr: Czyli kombinacja zaczyna się dużo wcześniej niż ofiara.
+
+Ekspert: Zaczyna się od dobrej gry. Kombinacje przychodzą do tego, kto ma lepiej ustawione figury. Taktyka to żniwa. Strategia to siew.
+
+Ruch spokojny.
+
+Piotr: Czy każdy ruch w kombinacji musi być szachem albo biciem?
+
+Ekspert: Prawie każdy. Ale najpiękniejsze kombinacje często mają w środku jeden ruch spokojny. Ruch, który niczego nie atakuje bezpośrednio, nie daje szacha, nic nie bije. A mimo to przeciwnik jest bezradny, bo groźba po tym ruchu jest tak silna, że żadna obrona nie wystarcza.
+
+Piotr: Jak go znaleźć?
+
+Ekspert: Ruch spokojny jest dobry wtedy, kiedy przeciwnik nie ma nic sensownego do zrobienia. Ani obrony przed twoją groźbą, ani własnego ataku, który byłby szybszy. Dlatego przed spokojnym ruchem zawsze liczysz dwie rzeczy. Twoją groźbę i jego najgroźniejszą odpowiedź. Jeśli jego najgroźniejsza odpowiedź przychodzi za późno, spokojny ruch jest najsilniejszym ruchem na szachownicy.
+
+Za chwilę opowiem ci partię, w której jeden spokojny ruch stał się jednym z najsłynniejszych ruchów w historii szachów.
+
+Sprawdzenie.
+
+Piotr: Mam łańcuch, mam kolejność, wszystko się zgadza. Gram?
+
+Ekspert: Jeszcze nie. Najpierw sprawdzenie. Trzy pytania, które zadajesz zawsze, zanim zrobisz pierwszy ruch kombinacji.
+
+Pierwsze: jaki jest jego najlepszy ruch w każdym momencie? Nie ten, który byś chciał. Najlepszy. Ruch pośredni, szach w odpowiedzi, bicie z tempem. Kombinacje najczęściej padają nie dlatego, że coś przeoczyłeś w swoich ruchach, tylko dlatego, że przeoczyłeś jeden jego ruch.
+
+Drugie: czy na końcu na pewno coś wygrywam? Policz materiał na końcu wariantu. Mat jest jasny. Ale jeśli kombinacja kończy się wymianą, upewnij się, że to ty jesteś na plusie.
+
+Trzecie: co się stanie, jeśli coś pójdzie nie tak? Czy mam bezpieczne wyjście, na przykład wieczny szach? Czy zostanę z niczym?
+
+Piotr: To dużo pytań.
+
+Ekspert: Przy szachownicy zajmują minutę. A ta minuta oszczędza godzinę gry w gorszej pozycji.
+
+Kiedy szukać.
+
+Piotr: Czy mam tak myśleć w każdym ruchu? Zabraknie mi czasu.
+
+Ekspert: Nie w każdym. Szukasz kombinacji wtedy, kiedy słyszysz sygnały. W każdym wykładzie podawałem ci listę. Król bez osłony. Luźne figury. Obrońca z dwoma zadaniami. Figury przeciwnika w jednym rzędzie. Twoja bateria wycelowana w coś cennego. Jeden sygnał to plotka, jak mówiłem w pierwszym wykładzie. Trzy to wiadomość. Kiedy słyszysz wiadomość, zatrzymujesz się i liczysz, nawet jeśli to kosztuje dziesięć minut.
+
+A gdy sygnałów nie ma, grasz spokojnie. Poprawiasz figury, zabierasz przeciwnikowi pola, zmuszasz go do ustępstw. Bo tak powstają wady, z których potem rodzą się kombinacje.
+
+Piotr: A jeśli liczę i nic nie znajduję?
+
+Ekspert: Wtedy nie grasz kombinacji, której nie ma. To też jest umiejętność. Ofiara zrobiona z nadziei, że jakoś to będzie, jest jak skok do basenu bez sprawdzenia, czy jest w nim woda. Najlepsi taktycy nie są tymi, którzy najwięcej oddają. Są tymi, którzy oddają wtedy, kiedy trzeba.
+
+Jak trenować.
+
+Piotr: Jak mam ćwiczyć, żeby to szło szybciej?
+
+Ekspert: Właśnie tak, jak robisz. Trzydzieści działów twojego kursu to słownik. Każde zadanie to słowo, które zapamiętujesz. Ale jest kilka rzeczy, które sprawiają, że słowa zostają w głowie, a nie tylko przelatują.
+
+Po pierwsze: rozwiązuj, nie zgaduj. Zanim zrobisz ruch, zobacz w głowie cały wariant do końca. Jeśli zgadniesz i trafisz, niczego się nie nauczyłeś.
+
+Po drugie: po każdym zadaniu nazwij pomysł. Powiedz sobie: to było zaciągnięcie pod widełki. To było odciągnięcie od ostatniej linii. Nazwany pomysł łatwiej rozpoznać następnym razem.
+
+Po trzecie: kiedy przerobisz działy po kolei, wróć do nich w przypadkowej kolejności. W dziale o zaciągnięciu wiesz, że szukasz zaciągnięcia. W partii nie wiesz. Dopiero mieszane zadania uczą rozpoznawania.
+
+Po czwarte: wracaj do zadań, które zepsułeś. Błędy są najlepszymi nauczycielami, tylko trzeba z nimi rozmawiać więcej niż raz.
+
+Piotr: A te wykłady?
+
+Ekspert: Te wykłady są po to, żebyś przy zadaniach rozumiał, dlaczego coś działa. Szachownica uczy rąk. Słuchanie uczy głowy. Potrzebujesz obu.
+
+Strona broniącego.
+
+Piotr: A obrona? Przez cały cykl mówiliśmy o niej na końcu każdego wykładu.
+
+Ekspert: I wszystkie te rady sprowadzają się do jednego: nie zostawiaj wad. Nie zostawiaj króla bez okienka. Nie zostawiaj luźnych figur. Nie dawaj jednej figurze dwóch zadań. Nie ustawiaj króla i hetmana na jednej linii ani w zasięgu jednego skoku. Nie bierz prezentów bez sprawdzenia, gdzie potem staniesz i czego przestaniesz pilnować. Patrz na linie przeciwnika, nie tylko na jego figury.
+
+Piotr: A jeśli przeciwnik już zaczął kombinację?
+
+Ekspert: Szukaj jego braków. Kombinacja przeciwnika też jest łańcuchem i też ma słabe ogniwo. Ruch pośredni, szach w odpowiedzi, kontratak. Obrońca, który w środku cudzej kombinacji zadaje sobie pytanie: czego on potrzebuje, żeby to zadziałało, i jak mu to odebrać, często znajduje obronę, której atakujący nie przewidział.
+
+Berlin, czyli wiecznie zielona partia.
+
+Piotr: Na koniec cyklu należy się wielka historia.
+
+Ekspert: Należy się. Berlin, rok tysiąc osiemset pięćdziesiąty drugi. Partia towarzyska. Białymi gra Adolf Anderssen, nauczyciel matematyki z Wrocławia i najlepszy szachista swoich czasów. Czarnymi Jean Dufresne, berliński szachista i autor popularnych podręczników szachowych.
+
+Piotr: Wrocław.
+
+Ekspert: Wtedy Breslau. Anderssen urodził się tam, uczył tam i tam umarł. Rok wcześniej zagrał partię, którą nazwano nieśmiertelną. A ta jest jej młodszą siostrą.
+
+Piotr: Co się dzieje?
+
+Ekspert: Partia jest ostra od pierwszych ruchów. Czarny król zostaje w centrum. Biały król zroszował. Około dwudziestego ruchu czarni ustawili wieżę na otwartej linii przeciwko białemu królowi, a ich hetman czeka tuż obok. Atak czarnych wygląda bardzo groźnie. To jest moment, w którym większość graczy zaczyna się bronić.
+
+Piotr: A Anderssen?
+
+Ekspert: Anderssen robi ruch spokojny. Przestawia wieżę na linię de, w stronę czarnego króla. Nie daje szacha, nic nie bije, nic nie broni. Przed wieżą na tej linii stoi jego własny goniec, a dalej, tuż obok czarnego króla, czarna figura. Zbudował baterię. Figurę z tyłu. Dufresne bierze białego skoczka i grozi matem w następnym ruchu.
+
+Piotr: Czyli Anderssen ma jeden ruch.
+
+Ekspert: Ma jeden ruch, ale każdy jego ruch od tej chwili będzie szachem. Najpierw wieża bije czarną figurę tuż przed czarnym królem, z szachem. Czarny skoczek ją zbija i staje na tym polu. Zapamiętaj go, jeszcze wróci. Potem Anderssen bije hetmanem czarną figurę tuż obok czarnego króla, z szachem, i zostawia hetmana do wzięcia. Król bije hetmana i staje na linii de, dokładnie na linii białej wieży.
+
+Piotr: Zaciągnięcie na linię ataku.
+
+Ekspert: Dokładnie. I teraz goniec, który stał przed wieżą, schodzi z linii. Z szachem. Wieża też daje szacha. Podwójny szach. Uwolnienie i otwarty atak w jednym ruchu. Król musi uciekać. Goniec daje następnego szacha. Król ucieka dalej, na ostatnie wolne pole. A na koniec biały goniec bierze tego właśnie czarnego skoczka, który chwilę wcześniej zbił wieżę. Mat. Skoczek, którego zaciągnięto na to pole, zamknął własnemu królowi drogę ucieczki.
+
+Piotr: Ile tematów?
+
+Ekspert: Policz sam. Figura z tyłu, czyli bateria zbudowana spokojnym ruchem. Zaciągnięcie skoczka i zaciągnięcie króla. Uwolnienie linii przez gońca. Podwójny szach. A wszystko w wyścigu z zegarem, bo czarni mieli mata w jednym ruchu. Anderssen nie bronił się ani razu. Po prostu był szybszy.
+
+Piotr: Skąd nazwa wiecznie zielona?
+
+Ekspert: Po śmierci Anderssena jego dawny rywal Wilhelm Steinitz, pierwszy oficjalny mistrz świata, skomentował tę partię i przy spokojnym ruchu wieżą nazwał ją wiecznie zieloną. Nazwa została na zawsze.
+
+Piotr: A czy ta kombinacja była poprawna?
+
+Ekspert: Tu jest najlepsza część historii. Analitycy spierają się o nią do dziś. Późniejsi analitycy pokazali, że zamiast brać skoczka czarni mieli lepszą obronę. Z najlepszą grą mogli prawdopodobnie utrzymać remis. Dufresne tej obrony nie znalazł. I to jest ostatnia lekcja tego cyklu. Kombinacja nie musi być doskonała na wieki. Musi być silniejsza niż obrona, którą przeciwnik znajdzie przy szachownicy. A żeby znaleźć dobrą obronę, przeciwnik też musi znać sześć słów. Większość ich nie zna.
+
+Maksyma i pytania na szachownicę.
+
+Ekspert: Maksyma na koniec cyklu: najpierw wada, potem obraz, potem brakujące ogniwo. Reszta to wymuszenie.
+
+Trzy pytania, które zabierasz na szachownicę już na zawsze.
+
+Pierwsze: jaką wadę ma jego pozycja, a jaką moja?
+
+Drugie: jaki byłby mój cios, gdyby wszystko poszło po mojej myśli, i czego mu brakuje?
+
+Trzecie: którym z sześciu pomysłów dostarczę brakujące ogniwo i czy każdy mój ruch po drodze coś wymusza?
+
+W skrócie.
+
+Ekspert: Podsumujmy cały cykl. Trzydzieści tematów to sześć pomysłów. Otwarcie linii daje drogę. Uwolnienie usuwa twoją przeszkodę. Zaciągnięcie stawia jego figurę tam, gdzie chcesz. Odciągnięcie zabiera strażnika z posterunku. Zasłona stawia mur przed jego oczami. Figura z tyłu daje dwa ruchy w jednym. Kombinacja to łańcuch tych pomysłów. Zaczynasz od wady, widzisz obraz końcowy, pytasz, czego brakuje, i dobierasz słowo. Ustalasz kolejność: najpierw ruchy najbardziej wymuszające i te, które przygotowują następne. Sprawdzasz najlepsze odpowiedzi przeciwnika. A potem grasz. Odważnie, ale z policzonym końcem.
+
+Piotr: Czyli w skrócie: kombinacja to nie natchnienie, tylko sześć słów, jedna gramatyka i dużo ćwiczeń.
+
+Ekspert: Masz rację, Piotr.
