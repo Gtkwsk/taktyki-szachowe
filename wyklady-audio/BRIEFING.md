@@ -12,6 +12,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 - `wyklad-04-odciagniecie.md`: wykład 4, działy 18–23 i 26 (odciągnięcie od ważnej linii, ostatniej linii, ważnego pola i od obrony figury, odciągnięcie pionów i figury wiążącej, odblokowanie). Ok. 3000 słów, ok. 20 minut słuchania. Anegdota: Bernstein – Capablanca, Moskwa 1914.
 - `wyklad-05-zaslona.md`: wykład 5, działy 24–25 (zasłona obrońcy innej figury i obrońcy przed matem, temat Nowotnego). Ok. 2700 słów, ok. 18 minut słuchania. Anegdota: Macdonald – Burn, Liverpool 1910.
 - `wyklad-06-figura-z-tylu.md`: wykład 6, działy 27–30 (otwarty atak, otwarty atak w natarciu na króla, rentgen, młynek). Ok. 2800 słów, ok. 19 minut słuchania. Anegdota: Torre – Lasker, Moskwa 1925.
+- `wyklad-07-kombinacja.md`: wykład 7, finał cyklu (jak łączyć sześć pomysłów: wada, obraz końcowy, brakujące ogniwo, kolejność, sprawdzenie, trening). Ok. 2800 słów, ok. 19 minut słuchania. Anegdota: Anderssen – Dufresne, Berlin 1852 (wiecznie zielona partia).
 
 ## Format pliku z wykładem
 
@@ -44,7 +45,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 | 4 | Odciągnięcie i odblokowanie | 18–23, 26 | Kto tu pilnuje i ile ma zadań? | gotowy |
 | 5 | Zasłona | 24–25 | Gdzie postawić mur między strażnikiem a tym, czego pilnuje? | gotowy |
 | 6 | Figura z tyłu: otwarty atak, rentgen, młynek | 27–30 | Co stoi za moimi i za jego figurami? | gotowy |
-| 7 | Finał: kombinacja | całość | Jak motywy łączą się w jedną kombinację? | do napisania |
+| 7 | Finał: kombinacja | całość | Jak motywy łączą się w jedną kombinację? | gotowy |
 
 ## Co dalej
 
