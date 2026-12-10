@@ -11,6 +11,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 - `wyklad-03-zaciagniecie.md`: wykład 3, działy 11–17 (zaciągnięcie: matowa sieć, linia ataku, związanie, uderzenie po linii, widełki skoczkowe i hetmańskie, nadciągająca figura). Ok. 3000 słów, ok. 20 minut słuchania. Anegdota: Edward Lasker – Thomas, Londyn 1912.
 - `wyklad-04-odciagniecie.md`: wykład 4, działy 18–23 i 26 (odciągnięcie od ważnej linii, ostatniej linii, ważnego pola i od obrony figury, odciągnięcie pionów i figury wiążącej, odblokowanie). Ok. 3000 słów, ok. 20 minut słuchania. Anegdota: Bernstein – Capablanca, Moskwa 1914.
 - `wyklad-05-zaslona.md`: wykład 5, działy 24–25 (zasłona obrońcy innej figury i obrońcy przed matem, temat Nowotnego). Ok. 2700 słów, ok. 18 minut słuchania. Anegdota: Macdonald – Burn, Liverpool 1910.
+- `wyklad-06-figura-z-tylu.md`: wykład 6, działy 27–30 (otwarty atak, otwarty atak w natarciu na króla, rentgen, młynek). Ok. 3200 słów, ok. 22 minuty słuchania. Anegdota: Torre – Lasker, Moskwa 1925.
 
 ## Format pliku z wykładem
 
@@ -42,7 +43,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 | 3 | Zaciągnięcie | 11–17 | Dokąd chcę ściągnąć jego figurę? | gotowy |
 | 4 | Odciągnięcie i odblokowanie | 18–23, 26 | Kto tu pilnuje i ile ma zadań? | gotowy |
 | 5 | Zasłona | 24–25 | Gdzie postawić mur między strażnikiem a tym, czego pilnuje? | gotowy |
-| 6 | Figura z tyłu: otwarty atak, rentgen, młynek | 27–30 | Co stoi za moimi i za jego figurami? | do napisania |
+| 6 | Figura z tyłu: otwarty atak, rentgen, młynek | 27–30 | Co stoi za moimi i za jego figurami? | gotowy |
 | 7 | Finał: kombinacja | całość | Jak motywy łączą się w jedną kombinację? | do napisania |
 
 ## Co dalej
