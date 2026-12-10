@@ -7,6 +7,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 ## Pliki
 
 - `wyklad-01-linie.md`: wykład 1, czyli mapa całego cyklu i działy 1–6 (otwarcie linii i przekątnych). Ok. 2800 słów, ok. 20 minut słuchania. To pilot: ton i długość czekają na akceptację.
+- `wyklad-02-uwolnienie.md`: wykład 2, działy 7–10 (uwolnienie linii poziomej, przekątnej, ważnego pola i linii pionowej). Ok. 3000 słów, ok. 20 minut słuchania. Anegdota: Réti – Tartakower, Wiedeń 1910.
 
 ## Format pliku z wykładem
 
@@ -34,7 +35,7 @@ Teksty powstają w rozmowie z Claude w aplikacji Claude, w dokumencie „Ekspert
 | Wykład | Rodzina | Działy | Pytanie przewodnie | Stan |
 | --- | --- | --- | --- | --- |
 | 1 | Linie | 1–6 | Która linia prowadzi do jego króla i ile zapłacę, żeby ją otworzyć? | gotowy (pilot) |
-| 2 | Uwolnienie | 7–10 | Która moja figura przeszkadza innej mojej figurze? | do napisania |
+| 2 | Uwolnienie | 7–10 | Która moja figura przeszkadza innej mojej figurze? | gotowy |
 | 3 | Zaciągnięcie | 11–17 | Dokąd chcę ściągnąć jego figurę? | do napisania |
 | 4 | Odciągnięcie i odblokowanie | 18–23, 26 | Kto tu pilnuje i ile ma zadań? | do napisania |
 | 5 | Zasłona | 24–25 | Gdzie postawić mur między strażnikiem a tym, czego pilnuje? | do napisania |
